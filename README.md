@@ -78,11 +78,3 @@ Untuk sintesis terpisah, gunakan Yosys 0.62 dan jalankan `./scripts/run_synthesi
 [GLS fungsional](final_asic/gls/long/run5_long.log) membandingkan keluaran RTL dan netlist selama 20.478.010 siklus. Skenario mencakup Pause, Resume, perubahan 60 ke 59, dan Reset. Pengujian RTL mencakup hitungan hingga 00.
 
 **Batas verifikasi** — STA memenuhi target di sembilan corner dengan SDC bawaan LibreLane. [GLS timing](final_asic/gls/sdf/diagnostic/diagnosis.txt) belum berhasil. Icarus Verilog 12.0 melaporkan timing checks yang tidak didukung dan sinyal internal tanpa penggerak. Anotasi SDF belum terverifikasi.
-
-## FPGA
-
-Board masih menunggu informasi dari pengampu. Wrapper, pemetaan pin, laporan resource, Fmax, demo, dan perbandingan FPGA dengan ASIC belum tersedia.
-
-## Penggunaan AI
-
-Kelompok menggunakan ChatGPT untuk membantu menyusun RTL, testbench, skrip analisis, diagnosis log, dan dokumentasi. Hasil pengujian yang dicantumkan berasal dari keluaran alat yang dijalankan pada proyek.
