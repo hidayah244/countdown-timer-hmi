@@ -1,0 +1,14 @@
+{
+    "json_h": "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/05-yosys-jsonheader/countdown_timer_core.h.json",
+    "nl": "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/06-yosys-synthesis/countdown_timer_core.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 446,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 506,
+        "design__instance__area": 5634.1536,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

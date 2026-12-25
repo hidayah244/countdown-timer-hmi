@@ -1,0 +1,12 @@
+VCD info: dumpfile tb_button_conditioner.vcd opened for output.
+PASS: Reset berhasil
+PASS: Bouncing berhasil disaring
+PASS: Tombol berhasil ditekan
+PASS: Tidak ada pulsa berulang
+PASS: Tombol berhasil dilepas
+PASS: Penekanan kedua berhasil
+--------------------------------
+TOTAL PULSA: 2
+SEMUA PENGUJIAN BUTTON BERHASIL
+--------------------------------
+tb/tb_button_conditioner.sv:121: $finish called at 496000 (1ps)

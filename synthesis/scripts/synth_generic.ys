@@ -1,0 +1,43 @@
+# ============================================
+# COUNTDOWN TIMER HMI
+# GENERIC LOGIC SYNTHESIS
+# ============================================
+
+# Membaca seluruh RTL SystemVerilog
+read_verilog -sv src/*.sv
+
+# Menentukan modul utama
+hierarchy -check -top countdown_timer_core
+
+# Mengubah procedural logic menjadi cell RTL
+proc
+
+# Optimasi awal
+opt
+
+# Pemeriksaan rangkaian
+check -assert
+
+# Statistik sebelum generic synthesis
+tee -o synthesis/reports/rtl_statistics.txt stat
+
+# Menjalankan generic synthesis
+synth -top countdown_timer_core -flatten
+
+# Membersihkan logika yang tidak diperlukan
+clean
+
+# Pemeriksaan hasil synthesis
+check -assert
+
+# Menyimpan statistik akhir
+tee -o synthesis/reports/generic_statistics.txt stat
+
+# Menyimpan netlist Verilog
+write_verilog -noattr synthesis/netlist/countdown_generic.v
+
+# Menyimpan netlist JSON
+write_json synthesis/netlist/countdown_generic.json
+
+# Menampilkan statistik akhir
+stat    

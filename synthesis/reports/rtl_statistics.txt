@@ -1,0 +1,211 @@
+
+14. Printing statistics.
+
+=== $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+      113 wire bits
+        8 public wires
+       43 public wire bits
+        6 ports
+        6 port bits
+       16 cells
+        2   $add
+        2   $eq
+        3   $logic_and
+        2   $logic_not
+        1   $logic_or
+        1   $mux
+        1   $not
+        1   $reduce_or
+        1   $sdff
+        2   $sdffe
+
+=== $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+       17 wire bits
+       11 public wires
+       17 public wire bits
+        9 ports
+       15 port bits
+        3 submodules
+        1   $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+        1   countdown_counter
+        1   fsm_controller
+
+=== $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+       49 wire bits
+        8 public wires
+       24 public wire bits
+        5 ports
+        5 port bits
+       14 cells
+        1   $add
+        2   $eq
+        1   $mux
+        2   $not
+        1   $reduce_and
+        2   $reduce_or
+        4   $sdff
+        1   $sdffe
+
+=== binary_to_bcd ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       25 wires
+       96 wire bits
+        3 public wires
+       14 public wire bits
+        3 ports
+       14 port bits
+       24 cells
+        6   $ge
+       12   $mux
+        6   $sub
+
+=== countdown_counter ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+       21 wire bits
+        6 public wires
+       11 public wire bits
+        6 ports
+       11 port bits
+        6 cells
+        1   $gt
+        2   $logic_and
+        1   $reduce_or
+        1   $sdffe
+        1   $sub
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       23 wires
+       45 wire bits
+       23 public wires
+       45 public wire bits
+        7 ports
+       14 port bits
+        2 cells
+        2   $adff
+        7 submodules
+        1   $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+        3   $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+        1   binary_to_bcd
+        1   display_scanner
+        1   seven_segment_decoder
+
+=== display_scanner ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        5 ports
+       15 port bits
+        2 cells
+        2   $mux
+
+=== fsm_controller ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       29 wires
+       41 wire bits
+       11 public wires
+       18 public wire bits
+       10 ports
+       16 port bits
+       22 cells
+        4   $eq
+        3   $logic_and
+        4   $logic_not
+        5   $mux
+        3   $ne
+        1   $pmux
+        1   $reduce_and
+        1   $sdffe
+
+=== seven_segment_decoder ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       11 wire bits
+        2 public wires
+       11 public wire bits
+        2 ports
+       11 port bits
+        1 memories
+      112 memory bits
+        2 cells
+        1   $meminit
+        1   $memrd_v2
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      116 countdown_timer_core
+       16   $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+        6   countdown_counter
+       22   fsm_controller
+       14 $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+       24 binary_to_bcd
+        2 display_scanner
+        2 seven_segment_decoder
+
+        +----------Count including submodules.
+        | 
+      177 wires
+      506 wire bits
+       93 public wires
+      246 public wire bits
+       63 ports
+      117 port bits
+        1 memories
+      112 memory bits
+        - processes
+      116 cells
+        5   $add
+        2   $adff
+       12   $eq
+        6   $ge
+        1   $gt
+        8   $logic_and
+        6   $logic_not
+        1   $logic_or
+        1   $meminit
+        1   $memrd_v2
+       23   $mux
+        3   $ne
+        7   $not
+        1   $pmux
+        4   $reduce_and
+        8   $reduce_or
+       13   $sdff
+        7   $sdffe
+        7   $sub
+        7 submodules
+        1   $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+        3   $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+        1   binary_to_bcd
+        1   display_scanner
+        1   seven_segment_decoder
+

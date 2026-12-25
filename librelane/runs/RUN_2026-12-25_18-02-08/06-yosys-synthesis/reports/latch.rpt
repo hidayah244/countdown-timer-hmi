@@ -1,0 +1,10 @@
+
+23. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fsm_controller.\enable' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+No latch inferred for signal `\fsm_controller.\load' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+No latch inferred for signal `\fsm_controller.\next_state' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31'.
+No latch inferred for signal `\binary_to_bcd.\tens' from process `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+No latch inferred for signal `\binary_to_bcd.\ones' from process `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+No latch inferred for signal `\display_scanner.\digit_select' from process `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+No latch inferred for signal `\display_scanner.\selected_bcd' from process `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+No latch inferred for signal `\seven_segment_decoder.\seg' from process `\seven_segment_decoder.$proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3'.

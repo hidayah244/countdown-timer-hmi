@@ -1,0 +1,4 @@
+VCD info: dumpfile gls/waveforms/run5_quick.vcd opened for output.
+PASS display 60, tens=10 ones=01
+PASS Run 5 RTL vs GLS, checked 146010 cycles
+gls/tb/tb_run5_compare.sv:70: $finish called at 14602000000 (1ps)

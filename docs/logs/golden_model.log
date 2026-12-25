@@ -1,0 +1,10 @@
+VCD info: dumpfile tb_golden_model.vcd opened for output.
+Akhir file Golden Model tercapai
+================================
+GOLDEN MODEL VERIFICATION
+TOTAL TEST : 1508
+PASS       : 1508
+FAIL       : 0
+================================
+VERIFIKASI GOLDEN MODEL BERHASIL
+tb/tb_golden_model.sv:116: $finish called at 15076000 (1ps)

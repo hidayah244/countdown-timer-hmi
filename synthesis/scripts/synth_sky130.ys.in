@@ -1,0 +1,40 @@
+# ============================================
+# COUNTDOWN TIMER HMI
+# SKY130 STANDARD CELL MAPPING
+# ============================================
+
+# Membaca RTL
+read_verilog -sv src/*.sv
+
+# Menentukan top module
+hierarchy -check -top countdown_timer_core
+
+# Generic synthesis tanpa ABC awal
+synth -top countdown_timer_core -flatten -noabc
+
+# Membaca standard cell library
+read_liberty -lib @LIBERTY_FILE@
+
+# Mapping flip-flop
+dfflibmap -liberty @LIBERTY_FILE@
+
+# Mapping logika kombinasi
+abc -liberty @LIBERTY_FILE@
+
+# Membersihkan rangkaian
+clean
+
+# Pemeriksaan struktur rangkaian
+check -assert
+
+# Statistik standard cell dan area
+tee -o synthesis/reports/sky130_statistics.txt stat -liberty @LIBERTY_FILE@
+
+# Menyimpan mapped netlist
+write_verilog -noattr -noexpr synthesis/netlist/countdown_sky130.v
+
+# Menyimpan JSON
+write_json synthesis/netlist/countdown_sky130.json
+
+# Statistik akhir
+stat -liberty @LIBERTY_FILE@

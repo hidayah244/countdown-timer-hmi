@@ -1,0 +1,8 @@
+VCD info: dumpfile tb_countdown_counter.vcd opened for output.
+PASS: Reset menghasilkan 60
+PASS: Counter tidak berubah saat disable
+PASS: Counter berhasil menjadi 59
+PASS: Counter berhasil mencapai 00
+PASS: Counter tetap 00
+SEMUA PENGUJIAN BERHASIL
+tb/tb_countdown_counter.sv:88: $finish called at 1250000 (1ps)

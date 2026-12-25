@@ -1,0 +1,7 @@
+VCD info: dumpfile gls/waveforms/run5_quick.vcd opened for output.
+PASS display 60, tens=10 ones=01
+Testing pause/resume. Please wait.
+PASS paused at 60
+PASS resumed to 59
+PASS Run 5 RTL vs GLS, checked 20478010 cycles
+gls/tb/tb_run5_compare.sv:70: $finish called at 2047802000000 (1ps)

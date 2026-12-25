@@ -1,0 +1,1919 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/clock_enable.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/clock_enable.sv' to AST representation.
+Storing AST representation for module `$abstract\clock_enable'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/countdown_counter.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/countdown_counter.sv' to AST representation.
+Storing AST representation for module `$abstract\countdown_counter'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/fsm_controller.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/fsm_controller.sv' to AST representation.
+Storing AST representation for module `$abstract\fsm_controller'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/timer_core.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/timer_core.sv' to AST representation.
+Storing AST representation for module `$abstract\timer_core'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv' to AST representation.
+Storing AST representation for module `$abstract\binary_to_bcd'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv' to AST representation.
+Storing AST representation for module `$abstract\seven_segment_decoder'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/display_scanner.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/display_scanner.sv' to AST representation.
+Storing AST representation for module `$abstract\display_scanner'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/button_conditioner.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/button_conditioner.sv' to AST representation.
+Storing AST representation for module `$abstract\button_conditioner'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv
+Parsing SystemVerilog input from `/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv' to AST representation.
+Storing AST representation for module `$abstract\countdown_timer_core'.
+Successfully finished Verilog frontend.
+
+11. Executing HIERARCHY pass (managing design hierarchy).
+
+12. Executing AST frontend in derive mode using pre-parsed AST for module `\countdown_timer_core'.
+Generating RTLIL representation for module `\countdown_timer_core'.
+
+12.1. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+
+12.2. Executing AST frontend in derive mode using pre-parsed AST for module `\seven_segment_decoder'.
+Generating RTLIL representation for module `\seven_segment_decoder'.
+
+12.3. Executing AST frontend in derive mode using pre-parsed AST for module `\display_scanner'.
+Generating RTLIL representation for module `\display_scanner'.
+
+12.4. Executing AST frontend in derive mode using pre-parsed AST for module `\binary_to_bcd'.
+Generating RTLIL representation for module `\binary_to_bcd'.
+Parameter \CLK_HZ = 10000000
+Parameter \SCAN_TOGGLE_HZ = 2000
+
+12.5. Executing AST frontend in derive mode using pre-parsed AST for module `\timer_core'.
+Parameter \CLK_HZ = 10000000
+Parameter \SCAN_TOGGLE_HZ = 2000
+Generating RTLIL representation for module `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core'.
+Parameter \DEBOUNCE_CYCLES = 100000
+
+12.6. Executing AST frontend in derive mode using pre-parsed AST for module `\button_conditioner'.
+Parameter \DEBOUNCE_CYCLES = 100000
+Generating RTLIL representation for module `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000'.
+Parameter \DEBOUNCE_CYCLES = 100000
+Found cached RTLIL representation for module `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000'.
+Parameter \DEBOUNCE_CYCLES = 100000
+Found cached RTLIL representation for module `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000'.
+
+12.7. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Used module:     \seven_segment_decoder
+Used module:     \display_scanner
+Used module:     \binary_to_bcd
+Used module:     $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+Used module:     $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+
+12.8. Executing AST frontend in derive mode using pre-parsed AST for module `\countdown_counter'.
+Generating RTLIL representation for module `\countdown_counter'.
+
+12.9. Executing AST frontend in derive mode using pre-parsed AST for module `\fsm_controller'.
+Generating RTLIL representation for module `\fsm_controller'.
+Parameter \CLK_HZ = 10000000
+Parameter \SCAN_TOGGLE_HZ = 2000
+
+12.10. Executing AST frontend in derive mode using pre-parsed AST for module `\clock_enable'.
+Parameter \CLK_HZ = 10000000
+Parameter \SCAN_TOGGLE_HZ = 2000
+Generating RTLIL representation for module `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable'.
+
+12.11. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Used module:     \seven_segment_decoder
+Used module:     \display_scanner
+Used module:     \binary_to_bcd
+Used module:     $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+Used module:         \countdown_counter
+Used module:         \fsm_controller
+Used module:         $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+Used module:     $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+
+12.12. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Used module:     \seven_segment_decoder
+Used module:     \display_scanner
+Used module:     \binary_to_bcd
+Used module:     $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+Used module:         \countdown_counter
+Used module:         \fsm_controller
+Used module:         $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+Used module:     $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+Removing unused module `$abstract\countdown_timer_core'.
+Removing unused module `$abstract\button_conditioner'.
+Removing unused module `$abstract\display_scanner'.
+Removing unused module `$abstract\seven_segment_decoder'.
+Removing unused module `$abstract\binary_to_bcd'.
+Removing unused module `$abstract\timer_core'.
+Removing unused module `$abstract\fsm_controller'.
+Removing unused module `$abstract\countdown_counter'.
+Removing unused module `$abstract\clock_enable'.
+Removed 9 unused modules.
+Renaming module countdown_timer_core to countdown_timer_core.
+
+13. Executing ATTRMAP pass (move or copy attributes).
+
+14. Executing TRIBUF pass.
+
+15. Executing HIERARCHY pass (managing design hierarchy).
+
+15.1. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Used module:     \seven_segment_decoder
+Used module:     \display_scanner
+Used module:     \binary_to_bcd
+Used module:     $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+Used module:         \countdown_counter
+Used module:         \fsm_controller
+Used module:         $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+Used module:     $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+
+15.2. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Used module:     \seven_segment_decoder
+Used module:     \display_scanner
+Used module:     \binary_to_bcd
+Used module:     $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core
+Used module:         \countdown_counter
+Used module:         \fsm_controller
+Used module:         $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable
+Used module:     $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000
+Removed 0 unused modules.
+
+16. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+17. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1 in module countdown_timer_core.
+Removed 1 dead cases from process $proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31 in module fsm_controller.
+Marked 6 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31 in module fsm_controller.
+Marked 1 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:27$30 in module fsm_controller.
+Marked 2 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:16$25 in module countdown_counter.
+Marked 3 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20 in module $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.
+Marked 1 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19 in module $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.
+Marked 6 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6 in module binary_to_bcd.
+Marked 1 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4 in module display_scanner.
+Marked 1 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3 in module seven_segment_decoder.
+Marked 2 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52 in module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.
+Marked 2 switch rules as full_case in process $proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:40$48 in module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.
+Removed a total of 1 dead cases.
+
+18. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 8 redundant assignments.
+Promoted 8 assignments to connections.
+
+19. Executing PROC_INIT pass (extract init attributes).
+
+20. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset in `\countdown_timer_core.$proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1'.
+
+21. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~27 debug messages>
+
+22. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\countdown_timer_core.$proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1'.
+     1/2: $0\reset_sync[0:0]
+     2/2: $0\reset_ff1[0:0]
+Creating decoders for process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+Creating decoders for process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31'.
+     1/6: $6\next_state[1:0]
+     2/6: $5\next_state[1:0]
+     3/6: $4\next_state[1:0]
+     4/6: $3\next_state[1:0]
+     5/6: $2\next_state[1:0]
+     6/6: $1\next_state[1:0]
+Creating decoders for process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:27$30'.
+     1/1: $0\state[1:0]
+Creating decoders for process `\countdown_counter.$proc$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:16$25'.
+     1/1: $0\count[5:0]
+Creating decoders for process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+     1/3: $0\button_pulse[0:0]
+     2/3: $0\debounce_count[16:0]
+     3/3: $0\button_level[0:0]
+Creating decoders for process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19'.
+     1/2: $0\sync_ff2[0:0]
+     2/2: $0\sync_ff1[0:0]
+Creating decoders for process `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+     1/12: $6\ones[3:0]
+     2/12: $6\tens[3:0]
+     3/12: $5\ones[3:0]
+     4/12: $5\tens[3:0]
+     5/12: $4\ones[3:0]
+     6/12: $4\tens[3:0]
+     7/12: $3\ones[3:0]
+     8/12: $3\tens[3:0]
+     9/12: $2\ones[3:0]
+    10/12: $2\tens[3:0]
+    11/12: $1\ones[3:0]
+    12/12: $1\tens[3:0]
+Creating decoders for process `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+     1/2: $1\digit_select[1:0]
+     2/2: $1\selected_bcd[3:0]
+Creating decoders for process `\seven_segment_decoder.$proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3'.
+     1/1: $1\seg[6:0]
+Creating decoders for process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52'.
+     1/2: $0\scan_count[12:0]
+     2/2: $0\scan_toggle[0:0]
+Creating decoders for process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:40$48'.
+     1/1: $0\sec_count[23:0]
+
+23. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\fsm_controller.\enable' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+No latch inferred for signal `\fsm_controller.\load' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+No latch inferred for signal `\fsm_controller.\next_state' from process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31'.
+No latch inferred for signal `\binary_to_bcd.\tens' from process `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+No latch inferred for signal `\binary_to_bcd.\ones' from process `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+No latch inferred for signal `\display_scanner.\digit_select' from process `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+No latch inferred for signal `\display_scanner.\selected_bcd' from process `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+No latch inferred for signal `\seven_segment_decoder.\seg' from process `\seven_segment_decoder.$proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3'.
+
+24. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\countdown_timer_core.\reset_ff1' using process `\countdown_timer_core.$proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1'.
+  created $adff cell `$procdff$310' with positive edge clock and positive level reset.
+Creating register for signal `\countdown_timer_core.\reset_sync' using process `\countdown_timer_core.$proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1'.
+  created $adff cell `$procdff$313' with positive edge clock and positive level reset.
+Creating register for signal `\fsm_controller.\state' using process `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:27$30'.
+  created $dff cell `$procdff$314' with positive edge clock.
+Creating register for signal `\countdown_counter.\count' using process `\countdown_counter.$proc$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:16$25'.
+  created $dff cell `$procdff$315' with positive edge clock.
+Creating register for signal `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.\button_level' using process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+  created $dff cell `$procdff$316' with positive edge clock.
+Creating register for signal `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.\button_pulse' using process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+  created $dff cell `$procdff$317' with positive edge clock.
+Creating register for signal `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.\debounce_count' using process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+  created $dff cell `$procdff$318' with positive edge clock.
+Creating register for signal `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.\sync_ff1' using process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19'.
+  created $dff cell `$procdff$319' with positive edge clock.
+Creating register for signal `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.\sync_ff2' using process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19'.
+  created $dff cell `$procdff$320' with positive edge clock.
+Creating register for signal `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.\scan_toggle' using process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52'.
+  created $dff cell `$procdff$321' with positive edge clock.
+Creating register for signal `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.\scan_count' using process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52'.
+  created $dff cell `$procdff$322' with positive edge clock.
+Creating register for signal `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.\sec_count' using process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:40$48'.
+  created $dff cell `$procdff$323' with positive edge clock.
+
+25. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+26. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `countdown_timer_core.$proc$/home/pikrii/countdown_timer/asic/src/countdown_timer_core.sv:45$1'.
+Removing empty process `fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:71$35'.
+Found and cleaned up 6 empty switches in `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31'.
+Removing empty process `fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:35$31'.
+Found and cleaned up 1 empty switch in `\fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:27$30'.
+Removing empty process `fsm_controller.$proc$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:27$30'.
+Found and cleaned up 3 empty switches in `\countdown_counter.$proc$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:16$25'.
+Removing empty process `countdown_counter.$proc$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:16$25'.
+Found and cleaned up 4 empty switches in `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+Removing empty process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:39$20'.
+Found and cleaned up 1 empty switch in `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19'.
+Removing empty process `$paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.$proc$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:26$19'.
+Found and cleaned up 6 empty switches in `\binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+Removing empty process `binary_to_bcd.$proc$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:10$6'.
+Found and cleaned up 1 empty switch in `\display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+Removing empty process `display_scanner.$proc$/home/pikrii/countdown_timer/asic/src/display_scanner.sv:12$4'.
+Found and cleaned up 1 empty switch in `\seven_segment_decoder.$proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3'.
+Removing empty process `seven_segment_decoder.$proc$/home/pikrii/countdown_timer/asic/src/seven_segment_decoder.sv:11$3'.
+Found and cleaned up 2 empty switches in `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52'.
+Removing empty process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:53$52'.
+Found and cleaned up 3 empty switches in `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:40$48'.
+Removing empty process `$paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.$proc$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:40$48'.
+Cleaned up 28 empty switches.
+
+27. Executing CHECK pass (checking for obvious problems).
+Checking module countdown_timer_core...
+Checking module fsm_controller...
+Checking module countdown_counter...
+Checking module $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000...
+Checking module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core...
+Checking module binary_to_bcd...
+Checking module display_scanner...
+Checking module seven_segment_decoder...
+Checking module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable...
+Found and reported 0 problems.
+
+28. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~3 debug messages>
+Optimizing module fsm_controller.
+<suppressed ~4 debug messages>
+Optimizing module countdown_counter.
+Optimizing module $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.
+<suppressed ~1 debug messages>
+Optimizing module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core.
+Optimizing module binary_to_bcd.
+Optimizing module display_scanner.
+<suppressed ~3 debug messages>
+Optimizing module seven_segment_decoder.
+Optimizing module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.
+
+29. Executing FLATTEN pass (flatten design).
+Deleting now unused module fsm_controller.
+Deleting now unused module countdown_counter.
+Deleting now unused module $paramod\button_conditioner\DEBOUNCE_CYCLES=s32'00000000000000011000011010100000.
+Deleting now unused module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\timer_core.
+Deleting now unused module binary_to_bcd.
+Deleting now unused module display_scanner.
+Deleting now unused module seven_segment_decoder.
+Deleting now unused module $paramod$962d17a57f2165e0eb75e6345a578522ebb95623\clock_enable.
+<suppressed ~10 debug messages>
+
+30. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+31. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 1 unused cells and 166 unused wires.
+<suppressed ~2 debug messages>
+
+32. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+33. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 194 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 185 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+34. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$165.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$168.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$171.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$177.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$180.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$183.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$186.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$189.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$195.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$198.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$201.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$204.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$210.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$213.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$216.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$219.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$225.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$228.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$231.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$237.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$240.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$243.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$249.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$252.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$258.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$261.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$267.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$273.
+    dead port 2/2 on $mux $flatten\u_timer.\u_fsm.$procmux$102.
+    dead port 2/2 on $mux $flatten\u_timer.\u_fsm.$procmux$64.
+    dead port 1/2 on $mux $flatten\u_timer.\u_fsm.$procmux$72.
+    dead port 1/2 on $mux $flatten\u_timer.\u_fsm.$procmux$75.
+    dead port 2/2 on $mux $flatten\u_timer.\u_fsm.$procmux$77.
+    dead port 1/2 on $mux $flatten\u_timer.\u_fsm.$procmux$85.
+    dead port 2/2 on $mux $flatten\u_timer.\u_fsm.$procmux$87.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$159.
+    dead port 2/2 on $mux $flatten\u_timer.\u_fsm.$procmux$94.
+    dead port 1/2 on $mux $flatten\u_bcd.$procmux$162.
+Removed 38 multiplexer ports.
+<suppressed ~127 debug messages>
+
+35. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+36. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 147 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+37. Executing OPT_DFF pass (perform DFF optimizations).
+
+38. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 47 unused wires.
+<suppressed ~1 debug messages>
+
+39. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+40. Rerunning OPT passes. (Maybe there is more to do…)
+
+41. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~89 debug messages>
+
+42. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+43. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 147 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+44. Executing OPT_DFF pass (perform DFF optimizations).
+
+45. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+46. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+47. Executing FSM pass (extract and optimize FSM).
+
+47.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register countdown_timer_core.u_timer.u_fsm.state.
+
+47.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\u_timer.u_fsm.state' from module `\countdown_timer_core'.
+  found $dff cell for state register: $flatten\u_timer.\u_fsm.$procdff$314
+  root of input selection tree: $flatten\u_timer.\u_fsm.$0\state[1:0]
+  found reset state: 2'00 (guessed from mux tree)
+  found ctrl input: \reset_sync
+  found ctrl input: $flatten\u_timer.\u_fsm.$procmux$105_CMP
+  found ctrl input: $flatten\u_timer.\u_fsm.$procmux$106_CMP
+  found ctrl input: $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:72$36_Y
+  found ctrl input: \u_timer.u_clock.load
+  found state code: 2'11
+  found ctrl input: \u_resume.button_pulse
+  found state code: 2'01
+  found ctrl input: $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:46$32_Y
+  found ctrl input: \u_pause.button_pulse
+  found ctrl input: $flatten\u_timer.\u_fsm.$logic_and$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$34_Y
+  found state code: 2'10
+  found ctrl input: \u_start.button_pulse
+  found state code: 2'00
+  found ctrl output: $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:72$36_Y
+  found ctrl output: \u_timer.u_clock.load
+  found ctrl output: $flatten\u_timer.\u_fsm.$procmux$105_CMP
+  found ctrl output: $flatten\u_timer.\u_fsm.$procmux$106_CMP
+  ctrl inputs: { $flatten\u_timer.\u_fsm.$logic_and$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$34_Y $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:46$32_Y \u_resume.button_pulse \u_pause.button_pulse \u_start.button_pulse \reset_sync }
+  ctrl outputs: { \u_timer.u_clock.load $flatten\u_timer.\u_fsm.$procmux$106_CMP $flatten\u_timer.\u_fsm.$procmux$105_CMP $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:72$36_Y $flatten\u_timer.\u_fsm.$0\state[1:0] }
+  transition:       2'00 6'----00 ->       2'00 6'100000
+  transition:       2'00 6'----10 ->       2'01 6'100001
+  transition:       2'00 6'-----1 ->       2'00 6'100000
+  transition:       2'10 6'--0--0 ->       2'10 6'010010
+  transition:       2'10 6'--1--0 ->       2'01 6'010001
+  transition:       2'10 6'-----1 ->       2'00 6'010000
+  transition:       2'01 6'00-0-0 ->       2'01 6'000101
+  transition:       2'01 6'10-0-0 ->       2'11 6'000111
+  transition:       2'01 6'-0-1-0 ->       2'10 6'000110
+  transition:       2'01 6'-1---0 ->       2'11 6'000111
+  transition:       2'01 6'-----1 ->       2'00 6'000100
+  transition:       2'11 6'-----0 ->       2'11 6'001011
+  transition:       2'11 6'-----1 ->       2'00 6'001000
+
+47.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_timer.u_fsm.state$334' from module `\countdown_timer_core'.
+
+47.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 12 unused cells and 14 unused wires.
+<suppressed ~16 debug messages>
+
+47.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\u_timer.u_fsm.state$334' from module `\countdown_timer_core'.
+  Removing unused output signal $flatten\u_timer.\u_fsm.$0\state[1:0] [0].
+  Removing unused output signal $flatten\u_timer.\u_fsm.$0\state[1:0] [1].
+  Removing unused output signal $flatten\u_timer.\u_fsm.$procmux$105_CMP.
+  Removing unused output signal $flatten\u_timer.\u_fsm.$procmux$106_CMP.
+
+47.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\u_timer.u_fsm.state$334' from module `\countdown_timer_core' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> ---1
+  10 -> --1-
+  01 -> -1--
+  11 -> 1---
+
+47.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\u_timer.u_fsm.state$334' from module `countdown_timer_core':
+-------------------------------------
+
+  Information on FSM $fsm$\u_timer.u_fsm.state$334 (\u_timer.u_fsm.state):
+
+  Number of input signals:    6
+  Number of output signals:   2
+  Number of state bits:       4
+
+  Input signals:
+    0: \reset_sync
+    1: \u_start.button_pulse
+    2: \u_pause.button_pulse
+    3: \u_resume.button_pulse
+    4: $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:46$32_Y
+    5: $flatten\u_timer.\u_fsm.$logic_and$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$34_Y
+
+  Output signals:
+    0: $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:72$36_Y
+    1: \u_timer.u_clock.load
+
+  State encoding:
+    0:     4'---1  <RESET STATE>
+    1:     4'--1-
+    2:     4'-1--
+    3:     4'1---
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 6'----00   ->     0 2'10
+      1:     0 6'-----1   ->     0 2'10
+      2:     0 6'----10   ->     2 2'10
+      3:     1 6'-----1   ->     0 2'00
+      4:     1 6'--0--0   ->     1 2'00
+      5:     1 6'--1--0   ->     2 2'00
+      6:     2 6'-----1   ->     0 2'01
+      7:     2 6'-0-1-0   ->     1 2'01
+      8:     2 6'00-0-0   ->     2 2'01
+      9:     2 6'10-0-0   ->     3 2'01
+     10:     2 6'-1---0   ->     3 2'01
+     11:     3 6'-----1   ->     0 2'00
+     12:     3 6'-----0   ->     3 2'00
+
+-------------------------------------
+
+47.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\u_timer.u_fsm.state$334' from module `\countdown_timer_core'.
+
+48. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~5 debug messages>
+
+49. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 158 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+50. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~81 debug messages>
+
+51. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+52. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 158 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+53. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $flatten\u_timer.\u_counter.$procdff$315 ($dff) from module countdown_timer_core (D = $flatten\u_timer.\u_counter.$procmux$112_Y, Q = \u_timer.u_counter.count, rval = 6'111100).
+Adding EN signal on $auto$ff.cc:337:slice$386 ($sdff) from module countdown_timer_core (D = $flatten\u_timer.\u_counter.$sub$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:24$29_Y, Q = \u_timer.u_counter.count).
+Adding SRST signal on $flatten\u_timer.\u_clock.$procdff$323 ($dff) from module countdown_timer_core (D = $flatten\u_timer.\u_clock.$procmux$303_Y, Q = \u_timer.u_clock.sec_count, rval = 24'000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$390 ($sdff) from module countdown_timer_core (D = $flatten\u_timer.\u_clock.$procmux$301_Y, Q = \u_timer.u_clock.sec_count).
+Adding SRST signal on $flatten\u_timer.\u_clock.$procdff$322 ($dff) from module countdown_timer_core (D = $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:66$55_Y, Q = \u_timer.u_clock.scan_count, rval = 13'0000000000000).
+Adding SRST signal on $flatten\u_timer.\u_clock.$procdff$321 ($dff) from module countdown_timer_core (D = $flatten\u_timer.\u_clock.$procmux$295_Y, Q = \u_timer.u_clock.scan_toggle, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$395 ($sdff) from module countdown_timer_core (D = $flatten\u_timer.\u_clock.$not$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:62$54_Y, Q = \u_timer.u_clock.scan_toggle).
+Adding SRST signal on $flatten\u_start.$procdff$320 ($dff) from module countdown_timer_core (D = \u_start.sync_ff1, Q = \u_start.sync_ff2, rval = 1'0).
+Adding SRST signal on $flatten\u_start.$procdff$319 ($dff) from module countdown_timer_core (D = \start, Q = \u_start.sync_ff1, rval = 1'0).
+Adding SRST signal on $flatten\u_start.$procdff$318 ($dff) from module countdown_timer_core (D = $flatten\u_start.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24_Y, Q = \u_start.debounce_count, rval = 17'00000000000000000).
+Adding SRST signal on $flatten\u_start.$procdff$317 ($dff) from module countdown_timer_core (D = $flatten\u_start.$procmux$121_Y, Q = \u_start.button_pulse, rval = 1'0).
+Adding SRST signal on $flatten\u_start.$procdff$316 ($dff) from module countdown_timer_core (D = $flatten\u_start.$procmux$144_Y, Q = \u_start.button_level, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$407 ($sdff) from module countdown_timer_core (D = \u_start.sync_ff2, Q = \u_start.button_level).
+Adding SRST signal on $flatten\u_resume.$procdff$320 ($dff) from module countdown_timer_core (D = \u_resume.sync_ff1, Q = \u_resume.sync_ff2, rval = 1'0).
+Adding SRST signal on $flatten\u_resume.$procdff$319 ($dff) from module countdown_timer_core (D = \resume, Q = \u_resume.sync_ff1, rval = 1'0).
+Adding SRST signal on $flatten\u_resume.$procdff$318 ($dff) from module countdown_timer_core (D = $flatten\u_resume.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24_Y, Q = \u_resume.debounce_count, rval = 17'00000000000000000).
+Adding SRST signal on $flatten\u_resume.$procdff$317 ($dff) from module countdown_timer_core (D = $flatten\u_resume.$procmux$121_Y, Q = \u_resume.button_pulse, rval = 1'0).
+Adding SRST signal on $flatten\u_resume.$procdff$316 ($dff) from module countdown_timer_core (D = $flatten\u_resume.$procmux$144_Y, Q = \u_resume.button_level, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$423 ($sdff) from module countdown_timer_core (D = \u_resume.sync_ff2, Q = \u_resume.button_level).
+Adding SRST signal on $flatten\u_pause.$procdff$320 ($dff) from module countdown_timer_core (D = \u_pause.sync_ff1, Q = \u_pause.sync_ff2, rval = 1'0).
+Adding SRST signal on $flatten\u_pause.$procdff$319 ($dff) from module countdown_timer_core (D = \pause, Q = \u_pause.sync_ff1, rval = 1'0).
+Adding SRST signal on $flatten\u_pause.$procdff$318 ($dff) from module countdown_timer_core (D = $flatten\u_pause.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24_Y, Q = \u_pause.debounce_count, rval = 17'00000000000000000).
+Adding SRST signal on $flatten\u_pause.$procdff$317 ($dff) from module countdown_timer_core (D = $flatten\u_pause.$procmux$121_Y, Q = \u_pause.button_pulse, rval = 1'0).
+Adding SRST signal on $flatten\u_pause.$procdff$316 ($dff) from module countdown_timer_core (D = $flatten\u_pause.$procmux$144_Y, Q = \u_pause.button_level, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$439 ($sdff) from module countdown_timer_core (D = \u_pause.sync_ff2, Q = \u_pause.button_level).
+
+54. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 42 unused cells and 49 unused wires.
+<suppressed ~43 debug messages>
+
+55. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+56. Rerunning OPT passes. (Maybe there is more to do…)
+
+57. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+58. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+59. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 133 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+60. Executing OPT_DFF pass (perform DFF optimizations).
+
+61. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+62. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+63. Executing WREDUCE pass (reducing word size of cells).
+Removed top 28 address bits (of 32) from memory init port countdown_timer_core.$flatten\u_decoder.$auto$mem.cc:351:emit$59 ($flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57).
+Removed top 1 bits (of 3) from port B of cell countdown_timer_core.$auto$fsm_map.cc:77:implement_pattern_cache$352 ($eq).
+Removed top 31 bits (of 32) from port B of cell countdown_timer_core.$flatten\u_timer.\u_counter.$gt$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:23$27 ($gt).
+Removed top 5 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$33 ($eq).
+Removed top 3 bits (of 4) from mux cell countdown_timer_core.$flatten\u_bcd.$procmux$174 ($mux).
+Removed top 2 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18 ($sub).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18 ($sub).
+Removed top 2 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:37$17 ($ge).
+Removed top 1 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16 ($sub).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16 ($sub).
+Removed top 2 bits (of 5) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16 ($sub).
+Removed top 1 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:32$15 ($ge).
+Removed top 1 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14 ($sub).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14 ($sub).
+Removed top 1 bits (of 5) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14 ($sub).
+Removed top 1 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:27$13 ($ge).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12 ($sub).
+Removed top 2 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12 ($sub).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10 ($sub).
+Removed top 4 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10 ($sub).
+Removed top 2 bits (of 6) from port Y of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8 ($sub).
+Removed top 2 bits (of 6) from port A of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8 ($sub).
+Removed top 2 bits (of 6) from port B of cell countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8 ($sub).
+Removed top 3 bits (of 4) from wire countdown_timer_core.$flatten\u_bcd.$6\tens[3:0].
+Removed top 2 bits (of 6) from wire countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8_Y.
+Removed top 2 bits (of 6) from wire countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10_Y.
+Removed top 2 bits (of 6) from wire countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12_Y.
+Removed top 2 bits (of 6) from wire countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16_Y.
+Removed top 2 bits (of 6) from wire countdown_timer_core.$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18_Y.
+Removed top 13 bits (of 24) from wire countdown_timer_core.$flatten\u_timer.\u_clock.$procmux$301_Y.
+
+64. Executing PEEPOPT pass (run peephole optimizers).
+
+65. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+66. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module countdown_timer_core:
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8 ($sub).
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10 ($sub).
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12 ($sub).
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14 ($sub).
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16 ($sub).
+  creating $macc model for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18 ($sub).
+  creating $macc model for $flatten\u_pause.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24 ($add).
+  creating $macc model for $flatten\u_resume.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24 ($add).
+  creating $macc model for $flatten\u_start.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24 ($add).
+  creating $macc model for $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:48$51 ($add).
+  creating $macc model for $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:66$55 ($add).
+  creating $macc model for $flatten\u_timer.\u_counter.$sub$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:24$29 ($sub).
+  creating $alu model for $macc $flatten\u_timer.\u_counter.$sub$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:24$29.
+  creating $alu model for $macc $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:66$55.
+  creating $alu model for $macc $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:48$51.
+  creating $alu model for $macc $flatten\u_start.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24.
+  creating $alu model for $macc $flatten\u_resume.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24.
+  creating $alu model for $macc $flatten\u_pause.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10.
+  creating $alu model for $macc $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8.
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:12$7 ($ge): new $alu
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:17$9 ($ge): new $alu
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:22$11 ($ge): new $alu
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:27$13 ($ge): new $alu
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:32$15 ($ge): new $alu
+  creating $alu model for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:37$17 ($ge): new $alu
+  creating $alu model for $flatten\u_timer.\u_counter.$gt$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:23$27 ($gt): new $alu
+  creating $alu model for $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$33 ($eq): merged with $flatten\u_timer.\u_counter.$sub$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:24$29.
+  creating $alu cell for $flatten\u_timer.\u_counter.$gt$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:23$27: $auto$alumacc.cc:512:replace_alu$459
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:37$17: $auto$alumacc.cc:512:replace_alu$470
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:32$15: $auto$alumacc.cc:512:replace_alu$483
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:27$13: $auto$alumacc.cc:512:replace_alu$496
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:22$11: $auto$alumacc.cc:512:replace_alu$509
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:17$9: $auto$alumacc.cc:512:replace_alu$522
+  creating $alu cell for $flatten\u_bcd.$ge$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:12$7: $auto$alumacc.cc:512:replace_alu$535
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:14$8: $auto$alumacc.cc:512:replace_alu$548
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:19$10: $auto$alumacc.cc:512:replace_alu$551
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:24$12: $auto$alumacc.cc:512:replace_alu$554
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14: $auto$alumacc.cc:512:replace_alu$557
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:34$16: $auto$alumacc.cc:512:replace_alu$560
+  creating $alu cell for $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:39$18: $auto$alumacc.cc:512:replace_alu$563
+  creating $alu cell for $flatten\u_pause.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24: $auto$alumacc.cc:512:replace_alu$566
+  creating $alu cell for $flatten\u_resume.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24: $auto$alumacc.cc:512:replace_alu$569
+  creating $alu cell for $flatten\u_start.$add$/home/pikrii/countdown_timer/asic/src/button_conditioner.sv:70$24: $auto$alumacc.cc:512:replace_alu$572
+  creating $alu cell for $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:48$51: $auto$alumacc.cc:512:replace_alu$575
+  creating $alu cell for $flatten\u_timer.\u_clock.$add$/home/pikrii/countdown_timer/asic/src/clock_enable.sv:66$55: $auto$alumacc.cc:512:replace_alu$578
+  creating $alu cell for $flatten\u_timer.\u_counter.$sub$/home/pikrii/countdown_timer/asic/src/countdown_counter.sv:24$29, $flatten\u_timer.\u_fsm.$eq$/home/pikrii/countdown_timer/asic/src/fsm_controller.sv:50$33: $auto$alumacc.cc:512:replace_alu$581
+  created 19 $alu and 0 $macc cells.
+
+67. Executing SHARE pass (SAT-based resource sharing).
+
+68. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~3 debug messages>
+
+69. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 166 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+70. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+71. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+72. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 166 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+73. Executing OPT_DFF pass (perform DFF optimizations).
+
+74. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~2 debug messages>
+
+75. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+76. Rerunning OPT passes. (Maybe there is more to do…)
+
+77. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+78. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+79. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 165 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+80. Executing OPT_DFF pass (perform DFF optimizations).
+
+81. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+82. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+83. Executing MEMORY pass.
+
+83.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+83.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+83.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+83.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+83.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57'[0] in module `\countdown_timer_core': no output FF found.
+Checking read port address `$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57'[0] in module `\countdown_timer_core': no address FF found.
+
+83.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+83.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+83.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+83.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+83.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+84. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+85. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~16 debug messages>
+
+86. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 180 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 163 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+<suppressed ~51 debug messages>
+Removed a total of 17 cells.
+
+87. Executing OPT_DFF pass (perform DFF optimizations).
+
+88. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+89. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory $flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57 in module \countdown_timer_core:
+  created 16 $dff cells and 0 static cells of width 7.
+  read interface: 0 $dff and 15 $mux cells.
+  write interface: 0 write mux blocks.
+
+90. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~4 debug messages>
+
+91. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 173 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+92. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+93. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][3][2]$657:
+      Old ports: A=7'0110011, B=7'1011011, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [3] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [6] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [4] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [2:0] } = { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [3] 4'1011 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][3][1]$654:
+      Old ports: A=7'1101101, B=7'1111001, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [4] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [2] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [6:5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [3] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [1:0] } = 5'11101
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][3][0]$651:
+      Old ports: A=7'1111110, B=7'0110000, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1]
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [6:2] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [0] } = { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] 2'11 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][3][4]$663:
+      Old ports: A=7'1111111, B=7'1111011, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646
+      New ports: A=1'1, B=1'0, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646 [2]
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646 [6:3] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646 [1:0] } = 6'111111
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$156:
+      Old ports: A=\u_timer.u_counter.count [3:0], B={ $auto$wreduce.cc:514:run$450 [3:1] \u_timer.u_counter.count [0] }, Y=$flatten\u_bcd.$6\ones[3:0]
+      New ports: A=\u_timer.u_counter.count [3:1], B=$auto$wreduce.cc:514:run$450 [3:1], Y=$flatten\u_bcd.$6\ones[3:0] [3:1]
+      New connections: $flatten\u_bcd.$6\ones[3:0] [0] = \u_timer.u_counter.count [0]
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$207:
+      Old ports: A={ 3'000 $auto$rtlil.cc:3341:ReduceOr$482 }, B=4'0010, Y=$flatten\u_bcd.$5\tens[3:0]
+      New ports: A={ 1'0 $auto$rtlil.cc:3341:ReduceOr$482 }, B=2'10, Y=$flatten\u_bcd.$5\tens[3:0] [1:0]
+      New connections: $flatten\u_bcd.$5\tens[3:0] [3:2] = 2'00
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][3][3]$660:
+      Old ports: A=7'1011111, B=7'1110000, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [6] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [4:1] } = { 2'11 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] }
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$645:
+      Old ports: A=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646, B=7'0000000, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637
+      New ports: A={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][2]$a$646 [2] 1'1 }, B=2'00, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [2] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [6:3] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [1] } = { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$642:
+      Old ports: A=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643, B=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635
+      New ports: A={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [3] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$a$643 [3] 2'01 }, B={ 1'1 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][1]$b$644 [0] }, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [6:5] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [3:2] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [0] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [4] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [1] } = { 1'1 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$b$635 [0] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$639:
+      Old ports: A=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640, B=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$a$634
+      New ports: A={ 1'1 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$a$640 [1] 1'0 }, B={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [4] 1'1 $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][2][0]$b$641 [2] 2'01 }, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$a$634 [4:0]
+      New connections: $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$a$634 [6:5] = { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][0]$a$634 [3] 1'1 }
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$192:
+      Old ports: A=$flatten\u_bcd.$6\ones[3:0], B={ $auto$wreduce.cc:514:run$449 [3:2] \u_timer.u_counter.count [1:0] }, Y=$flatten\u_bcd.$5\ones[3:0]
+      New ports: A=$flatten\u_bcd.$6\ones[3:0] [3:1], B={ $auto$wreduce.cc:514:run$449 [3:2] \u_timer.u_counter.count [1] }, Y=$flatten\u_bcd.$5\ones[3:0] [3:1]
+      New connections: $flatten\u_bcd.$5\ones[3:0] [0] = \u_timer.u_counter.count [0]
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$234:
+      Old ports: A=$flatten\u_bcd.$5\tens[3:0], B=4'0011, Y=$flatten\u_bcd.$4\tens[3:0]
+      New ports: A=$flatten\u_bcd.$5\tens[3:0] [1:0], B=2'11, Y=$flatten\u_bcd.$4\tens[3:0] [1:0]
+      New connections: $flatten\u_bcd.$4\tens[3:0] [3:2] = 2'00
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$636:
+      Old ports: A=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637, B=7'0000000, Y=$memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632
+      New ports: A={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [2] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][1][1]$a$637 [0] }, B=2'00, Y={ $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [2] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] }
+      New connections: { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [6:3] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [1] } = { $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] $memory$flatten\u_decoder.$auto$proc_rom.cc:155:do_switch$57$rdmux[0][0][0]$b$632 [0] }
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$222:
+      Old ports: A=$flatten\u_bcd.$5\ones[3:0], B={ $flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14_Y [3:1] \u_timer.u_counter.count [0] }, Y=$flatten\u_bcd.$4\ones[3:0]
+      New ports: A=$flatten\u_bcd.$5\ones[3:0] [3:1], B=$flatten\u_bcd.$sub$/home/pikrii/countdown_timer/asic/src/binary_to_bcd.sv:29$14_Y [3:1], Y=$flatten\u_bcd.$4\ones[3:0] [3:1]
+      New connections: $flatten\u_bcd.$4\ones[3:0] [0] = \u_timer.u_counter.count [0]
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$255:
+      Old ports: A=$flatten\u_bcd.$4\tens[3:0], B=4'0100, Y=$flatten\u_bcd.$3\tens[3:0]
+      New ports: A={ 1'0 $flatten\u_bcd.$4\tens[3:0] [1:0] }, B=3'100, Y=$flatten\u_bcd.$3\tens[3:0] [2:0]
+      New connections: $flatten\u_bcd.$3\tens[3:0] [3] = 1'0
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$246:
+      Old ports: A=$flatten\u_bcd.$4\ones[3:0], B={ $auto$wreduce.cc:514:run$448 [3] \u_timer.u_counter.count [2:0] }, Y=$flatten\u_bcd.$3\ones[3:0]
+      New ports: A=$flatten\u_bcd.$4\ones[3:0] [3:1], B={ $auto$wreduce.cc:514:run$448 [3] \u_timer.u_counter.count [2:1] }, Y=$flatten\u_bcd.$3\ones[3:0] [3:1]
+      New connections: $flatten\u_bcd.$3\ones[3:0] [0] = \u_timer.u_counter.count [0]
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$270:
+      Old ports: A=$flatten\u_bcd.$3\tens[3:0], B=4'0101, Y=$flatten\u_bcd.$2\tens[3:0]
+      New ports: A=$flatten\u_bcd.$3\tens[3:0] [2:0], B=3'101, Y=$flatten\u_bcd.$2\tens[3:0] [2:0]
+      New connections: $flatten\u_bcd.$2\tens[3:0] [3] = 1'0
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$264:
+      Old ports: A=$flatten\u_bcd.$3\ones[3:0], B={ $auto$wreduce.cc:514:run$447 [3:1] \u_timer.u_counter.count [0] }, Y=$flatten\u_bcd.$2\ones[3:0]
+      New ports: A=$flatten\u_bcd.$3\ones[3:0] [3:1], B=$auto$wreduce.cc:514:run$447 [3:1], Y=$flatten\u_bcd.$2\ones[3:0] [3:1]
+      New connections: $flatten\u_bcd.$2\ones[3:0] [0] = \u_timer.u_counter.count [0]
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$279:
+      Old ports: A=$flatten\u_bcd.$2\tens[3:0], B=4'0110, Y=\u_scanner.tens
+      New ports: A=$flatten\u_bcd.$2\tens[3:0] [2:0], B=3'110, Y=\u_scanner.tens [2:0]
+      New connections: \u_scanner.tens [3] = 1'0
+  Optimizing cells in module \countdown_timer_core.
+    Consolidated identical input bits for $mux cell $flatten\u_bcd.$procmux$276:
+      Old ports: A=$flatten\u_bcd.$2\ones[3:0], B={ $auto$wreduce.cc:514:run$446 [3:2] \u_timer.u_counter.count [1:0] }, Y=\u_scanner.ones
+      New ports: A=$flatten\u_bcd.$2\ones[3:0] [3:1], B={ $auto$wreduce.cc:514:run$446 [3:2] \u_timer.u_counter.count [1] }, Y=\u_scanner.ones [3:1]
+      New connections: \u_scanner.ones [0] = \u_timer.u_counter.count [0]
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 20 changes.
+
+94. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 173 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 171 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+95. Executing OPT_SHARE pass.
+
+96. Executing OPT_DFF pass (perform DFF optimizations).
+
+97. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 22 unused wires.
+<suppressed ~1 debug messages>
+
+98. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~1 debug messages>
+
+99. Rerunning OPT passes. (Maybe there is more to do…)
+
+100. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~29 debug messages>
+
+101. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+102. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 171 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+103. Executing OPT_SHARE pass.
+
+104. Executing OPT_DFF pass (perform DFF optimizations).
+
+105. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+106. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+107. Executing TECHMAP pass (map to technology primitives).
+
+107.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+107.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$a04dd9d4d8b430140c4ff94b50470fb380fda2a0\_90_alu for cells of type $alu.
+Using template $paramod$215440792383f7884e57d9c95f84e9552d0bf4ac\_90_alu for cells of type $alu.
+Using template $paramod$79aa992f2eb7f354d4aaf651790713cf239111fa\_90_alu for cells of type $alu.
+Using template $paramod$18205a5da979f93ffab44671dcc4a48cf14e25e2\_90_alu for cells of type $alu.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$740b056ede97228d3eae64ea2fdc81f0a33e0fe7\_90_alu for cells of type $alu.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_90_alu for cells of type $alu.
+Using template $paramod$dad13a281fa6a9ffd6dd427a87dc9a952e80e9ea\_90_alu for cells of type $alu.
+Using template $paramod$f956edc9fe4df758d9fdb10bfc518a364c99e75e\_90_alu for cells of type $alu.
+Using template $paramod$8b1a36ab2238111d2a0f4cb4ef2e14f2a55fc1f9\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2320 debug messages>
+
+108. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~1283 debug messages>
+
+109. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 952 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 839 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 817 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 812 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 808 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 807 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+<suppressed ~435 debug messages>
+Removed a total of 145 cells.
+
+110. Executing OPT_DFF pass (perform DFF optimizations).
+
+111. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 78 unused cells and 1107 unused wires.
+<suppressed ~79 debug messages>
+
+112. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~1 debug messages>
+
+113. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 728 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+114. Executing OPT_DFF pass (perform DFF optimizations).
+
+115. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+116. Executing ABC pass (technology mapping using ABC).
+
+116.1. Extracting gate netlist of module `\countdown_timer_core' to `<abc-temp-dir>/input.blif'..
+
+116.1.1. Executed ABC.
+Extracted 606 gates and 716 wires to a netlist network with 108 inputs and 119 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-DRdv4z/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+116.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       34
+ABC RESULTS:            ANDNOT cells:       96
+ABC RESULTS:               MUX cells:       33
+ABC RESULTS:              NAND cells:       63
+ABC RESULTS:               NOR cells:       26
+ABC RESULTS:               NOT cells:       12
+ABC RESULTS:                OR cells:       91
+ABC RESULTS:             ORNOT cells:       42
+ABC RESULTS:              XNOR cells:       15
+ABC RESULTS:               XOR cells:       84
+ABC RESULTS:        internal signals:      489
+ABC RESULTS:           input signals:      108
+ABC RESULTS:          output signals:      119
+Removing temp directory.
+Removing global temp directory.
+
+117. Executing OPT pass (performing simple optimizations).
+
+117.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+<suppressed ~5 debug messages>
+
+117.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 618 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Computing hashes of 616 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+117.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+117.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 1 unused cells and 482 unused wires.
+<suppressed ~10 debug messages>
+
+117.5. Finished fast OPT passes.
+
+118. Executing HIERARCHY pass (managing design hierarchy).
+
+118.1. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+
+118.2. Analyzing design hierarchy..
+Top module:  \countdown_timer_core
+Removed 0 unused modules.
+
+119. Executing CHECK pass (checking for obvious problems).
+Checking module countdown_timer_core...
+Found and reported 0 problems.
+
+120. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      505 wires
+      773 wire bits
+       82 public wires
+      225 public wire bits
+        7 ports
+       14 port bits
+      615 cells
+       96   $_ANDNOT_
+       34   $_AND_
+        2   $_DFF_PP1_
+        3   $_DFF_P_
+       33   $_MUX_
+       63   $_NAND_
+       25   $_NOR_
+       11   $_NOT_
+       42   $_ORNOT_
+       90   $_OR_
+       30   $_SDFFE_PP0P_
+        4   $_SDFFE_PP1P_
+       73   $_SDFF_PP0_
+       15   $_XNOR_
+       84   $_XOR_
+       10   $scopeinfo
+
+121. Executing OPT pass (performing simple optimizations).
+
+121.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+121.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 615 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+121.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \countdown_timer_core..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+121.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \countdown_timer_core.
+Performed a total of 0 changes.
+
+121.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\countdown_timer_core'.
+Computing hashes of 615 cells of `\countdown_timer_core'.
+Finding duplicate cells in `\countdown_timer_core'.
+Removed a total of 0 cells.
+
+121.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+121.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+
+121.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module countdown_timer_core.
+
+121.9. Finished fast OPT passes. (There is nothing left to do.)
+
+122. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 10 unused cells and 51 unused wires.
+<suppressed ~61 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib ",
+   "modules": {
+      "\\countdown_timer_core": {
+         "num_wires":         454,
+         "num_wire_bits":     677,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         605,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_DFF_PP1_": 2,
+            "$_DFF_P_": 3,
+            "$_MUX_": 33,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 11,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_SDFFE_PP0P_": 30,
+            "$_SDFFE_PP1P_": 4,
+            "$_SDFF_PP0_": 73,
+            "$_XNOR_": 15,
+            "$_XOR_": 84
+         }
+      }
+   },
+      "design": {
+         "num_wires":         454,
+         "num_wire_bits":     677,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         605,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_DFF_PP1_": 2,
+            "$_DFF_P_": 3,
+            "$_MUX_": 33,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 11,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_SDFFE_PP0P_": 30,
+            "$_SDFFE_PP1P_": 4,
+            "$_SDFF_PP0_": 73,
+            "$_XNOR_": 15,
+            "$_XOR_": 84
+         }
+      }
+}
+
+123. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      454 wires
+      677 wire bits
+       31 public wires
+      129 public wire bits
+        7 ports
+       14 port bits
+      605 cells
+       96   $_ANDNOT_
+       34   $_AND_
+        2   $_DFF_PP1_
+        3   $_DFF_P_
+       33   $_MUX_
+       63   $_NAND_
+       25   $_NOR_
+       11   $_NOT_
+       42   $_ORNOT_
+       90   $_OR_
+       30   $_SDFFE_PP0P_
+        4   $_SDFFE_PP1P_
+       73   $_SDFF_PP0_
+       15   $_XNOR_
+       84   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFF_PP1_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP1P_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+124. Executing TECHMAP pass (map to technology primitives).
+
+124.1. Executing Verilog-2005 frontend: /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+124.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+125. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+126. Executing TECHMAP pass (map to technology primitives).
+
+126.1. Executing Verilog-2005 frontend: /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+126.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+127. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+128. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+128.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\countdown_timer_core':
+  mapped 2 $_DFF_PN1_ cells to \sky130_fd_sc_hd__dfstp_2 cells.
+  mapped 110 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib ",
+   "modules": {
+      "\\countdown_timer_core": {
+         "num_wires":         597,
+         "num_wire_bits":     820,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         748,
+         "num_submodules":       0,
+         "area":              2392.294400,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_MUX_": 174,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 13,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_XNOR_": 15,
+            "$_XOR_": 84,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110
+         }
+      }
+   },
+      "design": {
+         "num_wires":         597,
+         "num_wire_bits":     820,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         748,
+         "num_submodules":       0,
+         "area":              2392.294400,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_MUX_": 174,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 13,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_XNOR_": 15,
+            "$_XOR_": 84,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110
+         }
+      }
+}
+
+129. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      597        - wires
+      820        - wire bits
+       31        - public wires
+      129        - public wire bits
+        7        - ports
+       14        - port bits
+      748 2.39E+03 cells
+       96        -   $_ANDNOT_
+       34        -   $_AND_
+      174        -   $_MUX_
+       63        -   $_NAND_
+       25        -   $_NOR_
+       13        -   $_NOT_
+       42        -   $_ORNOT_
+       90        -   $_OR_
+       15        -   $_XNOR_
+       84        -   $_XOR_
+        2    52.55   sky130_fd_sc_hd__dfstp_2
+      110 2.34E+03   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\countdown_timer_core': 2392.294400
+     of which used for sequential elements: 2392.294400 (100.00%)
+
+[INFO] Using generated ABC script '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/06-yosys-synthesis/AREA_0.abc'…
+
+130. Executing ABC pass (technology mapping using ABC).
+
+130.1. Extracting gate netlist of module `\countdown_timer_core' to `/tmp/yosys-abc-oN2app/input.blif'..
+
+130.1.1. Executed ABC.
+Extracted 636 gates and 753 wires to a netlist network with 115 inputs and 120 outputs.
+Running ABC script: /tmp/yosys-abc-oN2app/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-oN2app/abc.script"
+ABC: + read_blif /tmp/yosys-abc-oN2app/input.blif 
+ABC: + read_lib -w /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =    9.54 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: WireLoad = "none"  Gates =    392 (  4.8 %)   Cap = 14.2 ff (  1.0 %)   Area =     3233.10 ( 93.9 %)   Delay =  3360.14 ps  (  3.8 %)               
+ABC: Path  0 --      31 : 0    5 pi                       A =   0.00  Df =  37.9  -21.0 ps  S =  58.1 ps  Cin =  0.0 ff  Cout =  11.2 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     264 : 4    1 sky130_fd_sc_hd__or4bb_2 A =  12.51  Df = 621.4 -441.0 ps  S =  85.4 ps  Cin =  1.5 ff  Cout =   1.6 ff  Cmax = 312.2 ff  G =  100  
+ABC: Path  2 --     266 : 4    1 sky130_fd_sc_hd__or4b_2  A =  10.01  Df =1215.6 -946.4 ps  S =  89.9 ps  Cin =  1.5 ff  Cout =   1.4 ff  Cmax = 265.5 ff  G =   91  
+ABC: Path  3 --     267 : 4    2 sky130_fd_sc_hd__or4_2   A =   8.76  Df =1764.5-1270.2 ps  S = 103.1 ps  Cin =  1.5 ff  Cout =   4.0 ff  Cmax = 310.4 ff  G =  252  
+ABC: Path  4 --     268 : 3    2 sky130_fd_sc_hd__or3_2   A =   7.51  Df =2182.5-1383.2 ps  S =  75.7 ps  Cin =  1.5 ff  Cout =   3.0 ff  Cmax = 310.4 ff  G =  187  
+ABC: Path  5 --     421 : 3    5 sky130_fd_sc_hd__or3_2   A =   7.51  Df =2653.7-1718.8 ps  S = 114.5 ps  Cin =  1.5 ff  Cout =  14.8 ff  Cmax = 310.4 ff  G =  928  
+ABC: Path  6 --     422 : 1    3 sky130_fd_sc_hd__inv_2   A =   3.75  Df =2747.3-1763.6 ps  S =  62.5 ps  Cin =  4.5 ff  Cout =  10.1 ff  Cmax = 331.4 ff  G =  215  
+ABC: Path  7 --     429 : 3    1 sky130_fd_sc_hd__a21oi_2 A =   8.76  Df =2794.8-1704.6 ps  S =  68.3 ps  Cin =  4.6 ff  Cout =   1.6 ff  Cmax = 128.2 ff  G =   33  
+ABC: Path  8 --     431 : 3    1 sky130_fd_sc_hd__or3b_2  A =   8.76  Df =3360.1  -41.8 ps  S = 197.7 ps  Cin =  1.5 ff  Cout =  33.4 ff  Cmax = 269.2 ff  G = 2217  
+ABC: Start-point = pi30 (\u_timer.u_clock.sec_count [6]).  End-point = po49 ($auto$rtlil.cc:3583:MuxGate$4261).
+ABC: netlist                       : i/o =  115/  120  lat =    0  nd =   392  edge =   1103  area =3233.76  delay = 9.00  lev = 9
+ABC: + write_blif /tmp/yosys-abc-oN2app/output.blif 
+
+130.1.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       18
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       31
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       33
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:       20
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       24
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nand4_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       41
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:       54
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or4bb_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:        1
+ABC RESULTS:        internal signals:      518
+ABC RESULTS:           input signals:      115
+ABC RESULTS:          output signals:      120
+Removing temp directory.
+Removing global temp directory.
+
+131. Executing SETUNDEF pass (replace undef values with defined constants).
+
+132. Executing HILOMAP pass (mapping to constant drivers).
+
+133. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+134. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \countdown_timer_core..
+Removed 0 unused cells and 817 unused wires.
+<suppressed ~4 debug messages>
+
+135. Executing INSBUF pass (insert buffer cells for connected wires).
+Add countdown_timer_core/$auto$insbuf.cc:97:execute$4809: \scan_toggle -> \digit_select [0]
+
+136. Executing CHECK pass (checking for obvious problems).
+Checking module countdown_timer_core...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib ",
+   "modules": {
+      "\\countdown_timer_core": {
+         "num_wires":         504,
+         "num_wire_bits":     511,
+         "num_pub_wires":     119,
+         "num_pub_wire_bits": 126,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         506,
+         "num_submodules":       0,
+         "area":              5634.153600,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 2,
+            "sky130_fd_sc_hd__a21boi_2": 1,
+            "sky130_fd_sc_hd__a21o_2": 18,
+            "sky130_fd_sc_hd__a21oi_2": 28,
+            "sky130_fd_sc_hd__a22o_2": 2,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 2,
+            "sky130_fd_sc_hd__a31o_2": 9,
+            "sky130_fd_sc_hd__a41oi_2": 1,
+            "sky130_fd_sc_hd__and2_2": 31,
+            "sky130_fd_sc_hd__and2b_2": 6,
+            "sky130_fd_sc_hd__and3_2": 33,
+            "sky130_fd_sc_hd__and3b_2": 20,
+            "sky130_fd_sc_hd__and4_2": 16,
+            "sky130_fd_sc_hd__and4bb_2": 3,
+            "sky130_fd_sc_hd__buf_2": 1,
+            "sky130_fd_sc_hd__conb_1": 1,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110,
+            "sky130_fd_sc_hd__inv_2": 19,
+            "sky130_fd_sc_hd__mux2_1": 4,
+            "sky130_fd_sc_hd__nand2_2": 24,
+            "sky130_fd_sc_hd__nand2b_2": 1,
+            "sky130_fd_sc_hd__nand3_2": 2,
+            "sky130_fd_sc_hd__nand4_2": 3,
+            "sky130_fd_sc_hd__nor2_2": 41,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 3,
+            "sky130_fd_sc_hd__o211a_2": 6,
+            "sky130_fd_sc_hd__o21a_2": 16,
+            "sky130_fd_sc_hd__o21ai_2": 54,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o311a_2": 1,
+            "sky130_fd_sc_hd__o31a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 9,
+            "sky130_fd_sc_hd__or3_2": 5,
+            "sky130_fd_sc_hd__or3b_2": 2,
+            "sky130_fd_sc_hd__or4_2": 13,
+            "sky130_fd_sc_hd__or4b_2": 5,
+            "sky130_fd_sc_hd__or4bb_2": 2,
+            "sky130_fd_sc_hd__xnor2_2": 1,
+            "sky130_fd_sc_hd__xor2_2": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         504,
+         "num_wire_bits":     511,
+         "num_pub_wires":     119,
+         "num_pub_wire_bits": 126,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         506,
+         "num_submodules":       0,
+         "area":              5634.153600,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 2,
+            "sky130_fd_sc_hd__a21boi_2": 1,
+            "sky130_fd_sc_hd__a21o_2": 18,
+            "sky130_fd_sc_hd__a21oi_2": 28,
+            "sky130_fd_sc_hd__a22o_2": 2,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 2,
+            "sky130_fd_sc_hd__a31o_2": 9,
+            "sky130_fd_sc_hd__a41oi_2": 1,
+            "sky130_fd_sc_hd__and2_2": 31,
+            "sky130_fd_sc_hd__and2b_2": 6,
+            "sky130_fd_sc_hd__and3_2": 33,
+            "sky130_fd_sc_hd__and3b_2": 20,
+            "sky130_fd_sc_hd__and4_2": 16,
+            "sky130_fd_sc_hd__and4bb_2": 3,
+            "sky130_fd_sc_hd__buf_2": 1,
+            "sky130_fd_sc_hd__conb_1": 1,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110,
+            "sky130_fd_sc_hd__inv_2": 19,
+            "sky130_fd_sc_hd__mux2_1": 4,
+            "sky130_fd_sc_hd__nand2_2": 24,
+            "sky130_fd_sc_hd__nand2b_2": 1,
+            "sky130_fd_sc_hd__nand3_2": 2,
+            "sky130_fd_sc_hd__nand4_2": 3,
+            "sky130_fd_sc_hd__nor2_2": 41,
+            "sky130_fd_sc_hd__nor3_2": 2,
+            "sky130_fd_sc_hd__nor4_2": 3,
+            "sky130_fd_sc_hd__o211a_2": 6,
+            "sky130_fd_sc_hd__o21a_2": 16,
+            "sky130_fd_sc_hd__o21ai_2": 54,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 2,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o311a_2": 1,
+            "sky130_fd_sc_hd__o31a_2": 1,
+            "sky130_fd_sc_hd__or2_2": 9,
+            "sky130_fd_sc_hd__or3_2": 5,
+            "sky130_fd_sc_hd__or3b_2": 2,
+            "sky130_fd_sc_hd__or4_2": 13,
+            "sky130_fd_sc_hd__or4b_2": 5,
+            "sky130_fd_sc_hd__or4bb_2": 2,
+            "sky130_fd_sc_hd__xnor2_2": 1,
+            "sky130_fd_sc_hd__xor2_2": 1
+         }
+      }
+}
+
+137. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      504        - wires
+      511        - wire bits
+      119        - public wires
+      126        - public wire bits
+        7        - ports
+       14        - port bits
+      506 5.63E+03 cells
+        2   20.019   sky130_fd_sc_hd__a211o_2
+        1   11.261   sky130_fd_sc_hd__a21boi_2
+       18  157.651   sky130_fd_sc_hd__a21o_2
+       28  245.235   sky130_fd_sc_hd__a21oi_2
+        2   20.019   sky130_fd_sc_hd__a22o_2
+        1   11.261   sky130_fd_sc_hd__a2bb2o_2
+        2   22.522   sky130_fd_sc_hd__a311o_2
+        9   78.826   sky130_fd_sc_hd__a31o_2
+        1   16.266   sky130_fd_sc_hd__a41oi_2
+       31  232.723   sky130_fd_sc_hd__and2_2
+        6    52.55   sky130_fd_sc_hd__and2b_2
+       33  247.738   sky130_fd_sc_hd__and3_2
+       20  200.192   sky130_fd_sc_hd__and3b_2
+       16  160.154   sky130_fd_sc_hd__and4_2
+        3   37.536   sky130_fd_sc_hd__and4bb_2
+        1    5.005   sky130_fd_sc_hd__buf_2
+        1    3.754   sky130_fd_sc_hd__conb_1
+        2    52.55   sky130_fd_sc_hd__dfstp_2
+      110 2.34E+03   sky130_fd_sc_hd__dfxtp_2
+       19   71.318   sky130_fd_sc_hd__inv_2
+        4   45.043   sky130_fd_sc_hd__mux2_1
+       24  150.144   sky130_fd_sc_hd__nand2_2
+        1    8.758   sky130_fd_sc_hd__nand2b_2
+        2   20.019   sky130_fd_sc_hd__nand3_2
+        3   37.536   sky130_fd_sc_hd__nand4_2
+       41  256.496   sky130_fd_sc_hd__nor2_2
+        2   20.019   sky130_fd_sc_hd__nor3_2
+        3   37.536   sky130_fd_sc_hd__nor4_2
+        6   60.058   sky130_fd_sc_hd__o211a_2
+       16  140.134   sky130_fd_sc_hd__o21a_2
+       54  472.954   sky130_fd_sc_hd__o21ai_2
+        1   11.261   sky130_fd_sc_hd__o21bai_2
+        2   22.522   sky130_fd_sc_hd__o221a_2
+        1   11.261   sky130_fd_sc_hd__o2bb2a_2
+        1   11.261   sky130_fd_sc_hd__o311a_2
+        1    10.01   sky130_fd_sc_hd__o31a_2
+        9   56.304   sky130_fd_sc_hd__or2_2
+        5   37.536   sky130_fd_sc_hd__or3_2
+        2   17.517   sky130_fd_sc_hd__or3b_2
+       13  113.859   sky130_fd_sc_hd__or4_2
+        5   50.048   sky130_fd_sc_hd__or4b_2
+        2   25.024   sky130_fd_sc_hd__or4bb_2
+        1   16.266   sky130_fd_sc_hd__xnor2_2
+        1   16.266   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\countdown_timer_core': 5634.153600
+     of which used for sequential elements: 2392.294400 (42.46%)
+
+138. Executing Verilog backend.
+Dumping module `\countdown_timer_core'.
+
+139. Executing JSON backend.

@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/bc52c87553944039b8cbddca50e7398a.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/bc52c87553944039b8cbddca50e7398a.bb.v"

@@ -1,0 +1,17 @@
+VCD info: dumpfile tb_countdown_timer_core.vcd opened for output.
+PASS: Reset menghasilkan 60
+PASS: Bouncing Start disaring
+PASS: Timer RUNNING
+PASS: Countdown menjadi 57
+PASS: Timer PAUSED pada 57
+PASS: Nilai tetap saat Pause
+PASS: Timer kembali RUNNING
+PASS: Countdown berlanjut
+PASS: Timer mencapai 00
+PASS: Display angka 0 sesuai
+PASS: Tidak terjadi underflow
+PASS: Reset kembali ke 60
+================================
+SEMUA PENGUJIAN TOP LEVEL BERHASIL
+================================
+tb/tb_countdown_timer_core.sv:170: $finish called at 13866000 (1ps)

@@ -1,0 +1,65 @@
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/tmp/433f46673f204e0ab5e6bb960b659741.lib ",
+   "modules": {
+      "\\countdown_timer_core": {
+         "num_wires":         597,
+         "num_wire_bits":     820,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         748,
+         "num_submodules":       0,
+         "area":              2392.294400,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_MUX_": 174,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 13,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_XNOR_": 15,
+            "$_XOR_": 84,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110
+         }
+      }
+   },
+      "design": {
+         "num_wires":         597,
+         "num_wire_bits":     820,
+         "num_pub_wires":     31,
+         "num_pub_wire_bits": 129,
+         "num_ports":         7,
+         "num_port_bits":     14,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         748,
+         "num_submodules":       0,
+         "area":              2392.294400,
+         "sequential_area":    2392.294400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 96,
+            "$_AND_": 34,
+            "$_MUX_": 174,
+            "$_NAND_": 63,
+            "$_NOR_": 25,
+            "$_NOT_": 13,
+            "$_ORNOT_": 42,
+            "$_OR_": 90,
+            "$_XNOR_": 15,
+            "$_XOR_": 84,
+            "sky130_fd_sc_hd__dfstp_2": 2,
+            "sky130_fd_sc_hd__dfxtp_2": 110
+         }
+      }
+}
+

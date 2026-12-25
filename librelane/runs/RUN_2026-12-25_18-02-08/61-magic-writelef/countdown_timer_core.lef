@@ -1,0 +1,192 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO countdown_timer_core
+  CLASS BLOCK ;
+  FOREIGN countdown_timer_core ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 129.720 BY 140.440 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER met4 ;
+        RECT 24.340 10.640 25.940 128.080 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 30.030 124.200 31.630 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER met4 ;
+        RECT 21.040 10.640 22.640 128.080 ;
+    END
+    PORT
+      LAYER met5 ;
+        RECT 5.520 26.730 124.200 28.330 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.852000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 121.080 0.600 121.680 ;
+    END
+  END clk
+  PIN digit_select[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 91.170 140.160 91.450 140.440 ;
+    END
+  END digit_select[0]
+  PIN digit_select[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 90.250 140.160 90.530 140.440 ;
+    END
+  END digit_select[1]
+  PIN pause
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 51.720 0.600 52.320 ;
+    END
+  END pause
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 76.200 0.600 76.800 ;
+    END
+  END reset
+  PIN resume
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 62.600 0.600 63.200 ;
+    END
+  END resume
+  PIN seg[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 99.450 140.160 99.730 140.440 ;
+    END
+  END seg[0]
+  PIN seg[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 96.690 140.160 96.970 140.440 ;
+    END
+  END seg[1]
+  PIN seg[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 105.890 140.160 106.170 140.440 ;
+    END
+  END seg[2]
+  PIN seg[3]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 101.290 140.160 101.570 140.440 ;
+    END
+  END seg[3]
+  PIN seg[4]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 103.130 140.160 103.410 140.440 ;
+    END
+  END seg[4]
+  PIN seg[5]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 100.370 140.160 100.650 140.440 ;
+    END
+  END seg[5]
+  PIN seg[6]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.340600 ;
+    PORT
+      LAYER met2 ;
+        RECT 102.210 140.160 102.490 140.440 ;
+    END
+  END seg[6]
+  PIN start
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.213000 ;
+    PORT
+      LAYER met3 ;
+        RECT 0.000 74.840 0.600 75.440 ;
+    END
+  END start
+  OBS
+      LAYER nwell ;
+        RECT 5.330 10.795 124.390 128.030 ;
+      LAYER li1 ;
+        RECT 5.520 10.795 124.200 127.925 ;
+      LAYER met1 ;
+        RECT 3.750 10.640 124.200 128.080 ;
+      LAYER met2 ;
+        RECT 3.770 139.880 89.970 140.160 ;
+        RECT 90.810 139.880 90.890 140.160 ;
+        RECT 91.730 139.880 96.410 140.160 ;
+        RECT 97.250 139.880 99.170 140.160 ;
+        RECT 100.010 139.880 100.090 140.160 ;
+        RECT 100.930 139.880 101.010 140.160 ;
+        RECT 101.850 139.880 101.930 140.160 ;
+        RECT 102.770 139.880 102.850 140.160 ;
+        RECT 103.690 139.880 105.610 140.160 ;
+        RECT 106.450 139.880 122.260 140.160 ;
+        RECT 3.770 10.695 122.260 139.880 ;
+      LAYER met3 ;
+        RECT 0.600 122.080 113.555 128.005 ;
+        RECT 1.000 120.680 113.555 122.080 ;
+        RECT 0.600 77.200 113.555 120.680 ;
+        RECT 1.000 74.440 113.555 77.200 ;
+        RECT 0.600 63.600 113.555 74.440 ;
+        RECT 1.000 62.200 113.555 63.600 ;
+        RECT 0.600 52.720 113.555 62.200 ;
+        RECT 1.000 51.320 113.555 52.720 ;
+        RECT 0.600 10.715 113.555 51.320 ;
+  END
+END countdown_timer_core
+END LIBRARY
+

@@ -1,0 +1,30 @@
+
+17. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      496 wires
+      762 wire bits
+       80 public wires
+      221 public wire bits
+        7 ports
+       14 port bits
+      609 cells
+      105   $_ANDNOT_
+       36   $_AND_
+        2   $_DFF_PP1_
+       32   $_MUX_
+       58   $_NAND_
+       23   $_NOR_
+       12   $_NOT_
+       45   $_ORNOT_
+       78   $_OR_
+       32   $_SDFFE_PP0P_
+        4   $_SDFFE_PP1P_
+       73   $_SDFF_PP0_
+       18   $_XNOR_
+       81   $_XOR_
+       10   $scopeinfo
+

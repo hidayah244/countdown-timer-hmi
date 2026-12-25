@@ -1,0 +1,23 @@
+COUNTDOWN TIMER HMI
+GATE-LEVEL SIMULATION LONG TEST
+
+Design       : countdown_timer_core
+Library      : sky130_fd_sc_hd
+Clock        : 10 MHz
+Clock Period : 100 ns
+Simulation   : Functional GLS without SDF
+
+Checked Cycles  : 20478010
+Simulation Time : 2.047802 seconds
+Execution Time  : 5m33.604s
+Exit Code       : 0
+Mismatch        : 0
+
+Reset           : PASS
+Display 60      : PASS
+Pause           : PASS
+Resume          : PASS
+Countdown 59    : PASS
+RTL vs GLS      : PASS
+
+FINAL RESULT    : PASS

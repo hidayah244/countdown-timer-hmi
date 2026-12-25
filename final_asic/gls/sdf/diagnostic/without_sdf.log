@@ -1,0 +1,10 @@
+VCD info: dumpfile gls/sdf/waveforms/without_sdf.vcd opened for output.
+=================================
+GLS DISPLAY TEST
+Cycles     : 12000
+Errors     : 12000
+Digit 6    : 0
+Digit 0    : 0
+=================================
+FATAL: gls/sdf/tb/tb_gls_sdf.sv:113: FAIL: Display tidak sesuai
+       Time: 1204000000  Scope: tb_gls_sdf

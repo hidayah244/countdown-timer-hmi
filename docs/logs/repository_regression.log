@@ -1,0 +1,47 @@
+========================================
+ COUNTDOWN TIMER REGRESSION TEST
+========================================
+================================
+GOLDEN MODEL BERHASIL DIBUAT
+Total test vectors: 1508
+Output: build/golden_vectors.txt
+================================
+
+Running: tb_clock_enable
+[PASS] tb_clock_enable
+
+Running: tb_countdown_counter
+[PASS] tb_countdown_counter
+
+Running: tb_fsm_controller
+[PASS] tb_fsm_controller
+
+Running: tb_timer_integration
+[PASS] tb_timer_integration
+
+Running: tb_binary_to_bcd
+[PASS] tb_binary_to_bcd
+
+Running: tb_seven_segment_decoder
+[PASS] tb_seven_segment_decoder
+
+Running: tb_display_scanner
+[PASS] tb_display_scanner
+
+Running: tb_button_conditioner
+[PASS] tb_button_conditioner
+
+Running: tb_countdown_timer_core
+[PASS] tb_countdown_timer_core
+
+Running: tb_golden_model
+[PASS] tb_golden_model
+
+========================================
+ REGRESSION TEST SUMMARY
+========================================
+TOTAL TESTBENCH : 10
+PASS            : 10
+FAIL            : 0
+========================================
+ALL REGRESSION TESTS PASSED

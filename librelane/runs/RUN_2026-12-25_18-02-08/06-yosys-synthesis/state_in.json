@@ -1,0 +1,9 @@
+{
+    "json_h": "/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/05-yosys-jsonheader/countdown_timer_core.h.json",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 446,
+        "design__inferred_latch__count": 0
+    }
+}

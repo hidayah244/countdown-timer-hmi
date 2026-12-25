@@ -1,0 +1,11 @@
+Countdown Timer HMI | PPA pascalayout
+Clock 10 MHz (100 ns)
+Setup slack minimum 71.839127 ns (max_ss_100C_1v60)
+Hold slack minimum 0.105068 ns (min_ff_n40C_1v95)
+Daya nominal 85.636170 uW
+Daya tertinggi 100.438000 uW (max_ff_n40C_1v95)
+Daya metrics.csv 100.438039 uW
+Luas standard cell 7518.46 um2
+Luas core 13880.8 um2
+Luas die 18217.9 um2
+Utilisasi 54.1644%

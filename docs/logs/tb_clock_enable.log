@@ -1,0 +1,10 @@
+VCD info: dumpfile tb_clock_enable.vcd opened for output.
+PASS: Reset berhasil
+PASS: Tidak ada tick saat disable
+PASS: Tiga tick berhasil
+PASS: Pause berhasil
+PASS: Resume berhasil
+PASS: Scanner tetap berjalan
+PASS: Load berhasil
+SEMUA PENGUJIAN CLOCK ENABLE BERHASIL
+tb/tb_clock_enable.sv:129: $finish called at 896000 (1ps)

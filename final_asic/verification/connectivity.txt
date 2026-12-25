@@ -1,0 +1,4 @@
+timing__drv__floating__nets,2
+timing__drv__floating__pins,0
+design__disconnected_pin__count,0
+design__critical_disconnected_pin__count,0

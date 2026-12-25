@@ -1,0 +1,19 @@
+{
+    "DESIGN_NAME": "countdown_timer_core",
+    "VERILOG_FILES": [
+        "dir::src/clock_enable.sv",
+        "dir::src/countdown_counter.sv",
+        "dir::src/fsm_controller.sv",
+        "dir::src/timer_core.sv",
+        "dir::src/binary_to_bcd.sv",
+        "dir::src/seven_segment_decoder.sv",
+        "dir::src/display_scanner.sv",
+        "dir::src/button_conditioner.sv",
+        "dir::src/countdown_timer_core.sv"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 100.0,
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 40,
+    "RUN_POST_GRT_DESIGN_REPAIR": true
+}

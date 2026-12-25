@@ -1,0 +1,15 @@
+VCD info: dumpfile tb_timer_integration.vcd opened for output.
+PASS: count=60 state=00
+PASS: count=60 state=01
+PASS: count=59 state=01
+PASS: count=58 state=01
+PASS: count=58 state=10
+PASS: count=58 state=10
+PASS: count=58 state=01
+PASS: count=58 state=01
+PASS: count=57 state=01
+PASS: count=0 state=11
+PASS: count=0 state=11
+PASS: count=60 state=00
+SEMUA PENGUJIAN INTEGRASI BERHASIL
+tb/tb_timer_integration.sv:128: $finish called at 6556000 (1ps)

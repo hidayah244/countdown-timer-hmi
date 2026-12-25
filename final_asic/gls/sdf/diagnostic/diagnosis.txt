@@ -1,0 +1,31 @@
+COUNTDOWN TIMER HMI
+TIMING GLS DIAGNOSTIC REPORT
+
+Design     : countdown_timer_core
+Technology : SKY130A
+Library    : sky130_fd_sc_hd
+Simulator  : Icarus Verilog 12.0
+
+Functional GLS       : PASS
+Static Timing        : PASS
+Timing GLS no SDF    : FAIL
+Timing GLS with SDF  : FAIL
+
+Compilation warnings : 620
+Test cycles          : 12000
+Failed cycles        : 12000
+
+Observed issue:
+Timing checks are not supported and several
+delayed signals are not driven by the simulator.
+
+Both simulation configurations using timing
+models produced invalid display outputs.
+
+The suspected cause is simulator incompatibility
+with the SKY130 sequential timing models.
+
+SDF delay annotation has not been verified.
+
+Status:
+Timing GLS remains unresolved.

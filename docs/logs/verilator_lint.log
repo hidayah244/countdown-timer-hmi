@@ -1,0 +1,72 @@
+%Warning-EOFNEWLINE: rtl/binary_to_bcd.sv:53:10: Missing newline at end of file (POSIX 3.206).
+                                               : ... Suggest add newline.
+   53 | endmodule
+      |          ^
+                     ... For warning description see https://verilator.org/warn/EOFNEWLINE?v=5.032
+                     ... Use "/* verilator lint_off EOFNEWLINE */" and lint_on around source to disable this message.
+%Warning-EOFNEWLINE: rtl/button_conditioner.sv:75:10: Missing newline at end of file (POSIX 3.206).
+                                                    : ... Suggest add newline.
+   75 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/clock_enable.sv:64:10: Missing newline at end of file (POSIX 3.206).
+                                              : ... Suggest add newline.
+   64 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/countdown_timer_core.sv:145:10: Missing newline at end of file (POSIX 3.206).
+                                                       : ... Suggest add newline.
+  145 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/display_scanner.sv:32:10: Missing newline at end of file (POSIX 3.206).
+                                                 : ... Suggest add newline.
+   32 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/fsm_controller.sv:76:10: Missing newline at end of file (POSIX 3.206).
+                                                : ... Suggest add newline.
+   76 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/seven_segment_decoder.sv:33:10: Missing newline at end of file (POSIX 3.206).
+                                                       : ... Suggest add newline.
+   33 | endmodule
+      |          ^
+%Warning-EOFNEWLINE: rtl/timer_core.sv:60:10: Missing newline at end of file (POSIX 3.206).
+                                            : ... Suggest add newline.
+   60 | endmodule
+      |          ^
+%Warning-PINCONNECTEMPTY: rtl/countdown_timer_core.sv:63:10: Cell pin connected by name with empty reference: 'button_level'
+   63 |         .button_level(),
+      |          ^~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: rtl/countdown_timer_core.sv:77:10: Cell pin connected by name with empty reference: 'button_level'
+   77 |         .button_level(),
+      |          ^~~~~~~~~~~~
+%Warning-PINCONNECTEMPTY: rtl/countdown_timer_core.sv:91:10: Cell pin connected by name with empty reference: 'button_level'
+   91 |         .button_level(),
+      |          ^~~~~~~~~~~~
+%Warning-WIDTHEXPAND: rtl/clock_enable.sv:30:33: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'sec_count' generates 24 bits.
+                                               : ... note: In instance 'countdown_timer_core.u_timer.u_clock'
+   30 |                      (sec_count == CLK_HZ - 1);
+      |                                 ^~
+%Warning-WIDTHEXPAND: rtl/clock_enable.sv:38:27: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'sec_count' generates 24 bits.
+                                               : ... note: In instance 'countdown_timer_core.u_timer.u_clock'
+   38 |             if (sec_count == CLK_HZ - 1)
+      |                           ^~
+%Warning-WIDTHEXPAND: rtl/clock_enable.sv:53:28: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'scan_count' generates 13 bits.
+                                               : ... note: In instance 'countdown_timer_core.u_timer.u_clock'
+   53 |             if (scan_count == SCAN_DIV - 1) begin
+      |                            ^~
+%Warning-WIDTHEXPAND: rtl/button_conditioner.sv:55:37: Operator EQ expects 32 bits on the LHS, but LHS's VARREF 'debounce_count' generates 17 bits.
+                                                     : ... note: In instance 'countdown_timer_core.u_resume'
+   55 |             else if (debounce_count ==
+      |                                     ^~
+%Warning-UNUSEDSIGNAL: rtl/countdown_timer_core.sv:29:17: Signal is not used: 'state'
+                                                        : ... note: In instance 'countdown_timer_core'
+   29 |     logic [1:0] state;
+      |                 ^~~~~
+%Warning-UNUSEDSIGNAL: rtl/countdown_timer_core.sv:30:11: Signal is not used: 'tick_1s'
+                                                        : ... note: In instance 'countdown_timer_core'
+   30 |     logic tick_1s;
+      |           ^~~~~~~
+%Warning-UNUSEDSIGNAL: rtl/binary_to_bcd.sv:10:17: Bits of signal are not used: 'remainder'[5:4]
+                                                 : ... note: In instance 'countdown_timer_core.u_bcd'
+   10 |     logic [5:0] remainder;
+      |                 ^~~~~~~~~
+%Error: Exiting due to 18 warning(s)

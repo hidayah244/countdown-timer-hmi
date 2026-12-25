@@ -1,0 +1,4 @@
+PEMERIKSAAN KONEKSI NET FINAL
+==================================================
+Total nets diperiksa : 679
+Net dengan <= 1 koneksi : 0

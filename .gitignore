@@ -1,0 +1,48 @@
+# Simulation build outputs
+/build/
+/gls/build/
+/gls/sdf/build/
+obj_dir/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# Credentials
+.env
+*.pem
+*.key
+hosts.yml
+
+# Local backups
+/backup/
+
+# Temporary simulation waveforms
+/*.vcd
+
+# Local synthesis script with absolute paths
+/synthesis/scripts/synth_sky130.ys
+
+# Generated simulation binaries
+*.vvp
+*.o
+
+# Local credentials
+.env.*
+*.token

@@ -1,0 +1,132 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.odb'…
+Reading design constraints file at '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 20.0
+[INFO] Setting input delay to: 20.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO RSZ-0027] Inserted 4 sky130_fd_sc_hd__clkdlybuf4s25_1 input buffers.
+[INFO RSZ-0028] Inserted 9 sky130_fd_sc_hd__clkdlybuf4s25_1 output buffers.
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |       525
+       10 |     +0.0% |       0 |       0 |             0 |       515
+       20 |     +0.0% |       0 |       0 |             0 |       505
+       30 |     +0.0% |       0 |       0 |             0 |       495
+       40 |     +0.0% |       0 |       0 |             0 |       485
+       50 |     +0.0% |       0 |       0 |             0 |       475
+       60 |     +0.0% |       0 |       0 |             0 |       465
+       70 |     +0.0% |       0 |       0 |             0 |       455
+       80 |     +0.0% |       0 |       0 |             0 |       445
+       90 |     +0.0% |       0 |       0 |             0 |       435
+      100 |     +0.0% |       0 |       0 |             0 |       425
+      110 |     +0.0% |       0 |       0 |             0 |       415
+      120 |     +0.0% |       0 |       0 |             0 |       405
+      130 |     +0.0% |       0 |       0 |             0 |       395
+      140 |     +0.0% |       0 |       0 |             0 |       385
+      150 |     +0.0% |       0 |       0 |             0 |       375
+      160 |     +0.0% |       0 |       0 |             0 |       365
+      170 |     +0.0% |       0 |       0 |             0 |       355
+      180 |     +0.0% |       0 |       0 |             0 |       345
+      190 |     +0.0% |       0 |       0 |             0 |       335
+      200 |     +0.0% |       0 |       0 |             0 |       325
+      210 |     +0.3% |       0 |       2 |             1 |       315
+      220 |     +1.0% |       0 |       6 |             3 |       305
+      230 |     +1.0% |       0 |       6 |             3 |       295
+      240 |     +1.2% |       0 |       7 |             4 |       285
+      250 |     +1.2% |       0 |       7 |             4 |       275
+      260 |     +1.2% |       0 |       7 |             4 |       265
+      270 |     +1.2% |       0 |       7 |             4 |       255
+      280 |     +1.2% |       0 |       7 |             4 |       245
+      290 |     +1.2% |       0 |       7 |             4 |       235
+      300 |     +1.2% |       0 |       7 |             4 |       225
+      310 |     +1.2% |       0 |       7 |             4 |       215
+      320 |     +1.2% |       0 |       7 |             4 |       205
+      330 |     +1.2% |       0 |       7 |             4 |       195
+      340 |     +1.2% |       0 |       7 |             4 |       185
+      350 |     +1.2% |       0 |       7 |             4 |       175
+      360 |     +1.2% |       0 |       7 |             4 |       165
+      370 |     +1.2% |       0 |       7 |             4 |       155
+      380 |     +1.6% |       0 |       9 |             5 |       145
+      390 |     +1.6% |       0 |       9 |             5 |       135
+      400 |     +1.7% |       0 |      10 |             6 |       125
+      410 |     +1.9% |       0 |      11 |             7 |       115
+      420 |     +1.9% |       0 |      11 |             7 |       105
+      430 |     +1.9% |       0 |      11 |             7 |        95
+      440 |     +1.9% |       0 |      11 |             7 |        85
+      450 |     +1.9% |       0 |      11 |             7 |        75
+      460 |     +1.9% |       0 |      11 |             7 |        65
+      470 |     +1.9% |       0 |      11 |             7 |        55
+      480 |     +2.4% |       0 |      14 |             9 |        45
+      490 |     +2.4% |       0 |      14 |             9 |        35
+      500 |     +2.4% |       0 |      14 |             9 |        25
+      510 |     +2.4% |       0 |      14 |             9 |        15
+      520 |     +2.4% |       0 |      14 |             9 |         5
+    final |     +2.4% |       0 |      14 |             9 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 4 slew violations.
+[INFO RSZ-0035] Found 9 fanout violations.
+[INFO RSZ-0038] Inserted 14 buffers in 9 nets.
+[INFO RSZ-0042] Inserted 1 tie sky130_fd_sc_hd__conb_1 instances.
+[WARNING RSZ-0020] found 2 floating nets.
+ VGND
+ VPWR
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement       1498.6 u
+average displacement        1.8 u
+max displacement           20.9 u
+original HPWL            6212.0 u
+legalized HPWL           7695.2 u
+delta HPWL                   24 %
+
+[INFO DPL-0020] Mirrored 198 instances
+[INFO DPL-0021] HPWL before            7695.2 u
+[INFO DPL-0022] HPWL after             7400.3 u
+[INFO DPL-0023] HPWL delta               -3.8 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 112 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                86     322.81
+  Tap cell                                202     252.74
+  Buffer                                    1       5.00
+  Timing Repair Buffer                     27     270.26
+  Inverter                                 19      71.32
+  Sequential cell                         112    2392.29
+  Multi-Input combinational cell          374    3165.54
+  Total                                   821    6479.96
+Writing OpenROAD database to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/32-openroad-repairdesignpostgpl/countdown_timer_core.odb'…
+Writing netlist to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/32-openroad-repairdesignpostgpl/countdown_timer_core.nl.v'…
+Writing powered netlist to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/32-openroad-repairdesignpostgpl/countdown_timer_core.pnl.v'…
+Writing layout to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/32-openroad-repairdesignpostgpl/countdown_timer_core.def'…
+Writing timing constraints to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/32-openroad-repairdesignpostgpl/countdown_timer_core.sdc'…

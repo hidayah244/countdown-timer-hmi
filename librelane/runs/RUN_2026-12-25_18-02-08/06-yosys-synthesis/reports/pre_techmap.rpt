@@ -1,0 +1,45 @@
+123. Printing statistics.
+
+=== countdown_timer_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      454 wires
+      677 wire bits
+       31 public wires
+      129 public wire bits
+        7 ports
+       14 port bits
+      605 cells
+       96   $_ANDNOT_
+       34   $_AND_
+        2   $_DFF_PP1_
+        3   $_DFF_P_
+       33   $_MUX_
+       63   $_NAND_
+       25   $_NOR_
+       11   $_NOT_
+       42   $_ORNOT_
+       90   $_OR_
+       30   $_SDFFE_PP0P_
+        4   $_SDFFE_PP1P_
+       73   $_SDFF_PP0_
+       15   $_XNOR_
+       84   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFF_PP1_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFFE_PP1P_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+

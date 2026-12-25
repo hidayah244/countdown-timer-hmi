@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/31-openroad-stamidpnr/or_metrics_out.json /nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/sta/corner.tcl

@@ -1,0 +1,11 @@
+VCD info: dumpfile tb_fsm_controller.vcd opened for output.
+PASS: state=00 enable=0 load=1
+PASS: state=01 enable=1 load=0
+PASS: state=10 enable=0 load=0
+PASS: state=10 enable=0 load=0
+PASS: state=01 enable=1 load=0
+PASS: state=11 enable=0 load=0
+PASS: state=11 enable=0 load=0
+PASS: state=00 enable=0 load=1
+SEMUA PENGUJIAN FSM BERHASIL
+tb/tb_fsm_controller.sv:104: $finish called at 76000 (1ps)

@@ -1,0 +1,155 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/pikrii/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/25-openroad-ioplacement/countdown_timer_core.odb'…
+Reading design constraints file at '/nix/store/1pkfh3p98m8i3jp642n3bznpjfq65i6m-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 20.0
+[INFO] Setting input delay to: 20.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
++ global_placement -density 0.524103 -routability_driven -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 124.200 127.840 ) um
+[INFO GPL-0036] Movable instances area:       5634.154 um^2
+[INFO GPL-0037] Total instances area:         6209.706 um^2
+[INFO GPL-0035] Pin density area adjust:       912.844 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:               794
+[INFO GPL-0007] Movable instances:                 506
+[INFO GPL-0008] Fixed instances:                   288
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                    511
+[INFO GPL-0011] Number of pins:                   1850
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 129.720 140.440 ) um
+[INFO GPL-0013] Core BBox: (  5.520 10.880 ) ( 124.200 127.840 ) um
+[INFO GPL-0016] Core area:                   13880.813 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                 13880.813 um^2
+[INFO GPL-0017] Fixed instances area:          575.552 um^2
+[INFO GPL-0018] Movable instances area:       6546.997 um^2
+[INFO GPL-0019] Utilization:                    49.206 %
+[INFO GPL-0020] Standard cells area:          6546.997 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 506	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00054105 HPWL: 9416887
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00005605 HPWL: 5870548
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00003076 HPWL: 5589166
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00003062 HPWL: 5538259
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00005447 HPWL: 5493629
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00002934 HPWL: 5496752
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00003350 HPWL: 5469887
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00017294 HPWL: 5463326
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00011897 HPWL: 5431277
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00021096 HPWL: 5428179
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00001471 HPWL: 5387586
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00004325 HPWL: 5390400
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00000765 HPWL: 5362240
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.5241
+[INFO GPL-0024] Movable insts average area:     12.939 um^2
+[INFO GPL-0025] Ideal bin area:                 24.687 um^2
+[INFO GPL-0026] Ideal bin count:                   562
+[INFO GPL-0027] Total bin area:              13880.813 um^2
+[INFO GPL-0028] Bin count (X, Y):          16 ,     16
+[INFO GPL-0029] Bin size (W * H):       7.418 *  7.310 um
+[INFO GPL-0030] Number of bins:                    256
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9295 |  2.040194e+03 |   +0.00% |  2.94e-15 |      
+       10 |   0.9069 |  2.256532e+03 |  +10.60% |  4.79e-15 |      
+       20 |   0.9003 |  2.301575e+03 |   +2.00% |  7.80e-15 |      
+       30 |   0.8954 |  2.274974e+03 |   -1.16% |  1.27e-14 |      
+       40 |   0.8928 |  2.279713e+03 |   +0.21% |  2.07e-14 |      
+       50 |   0.8887 |  2.282571e+03 |   +0.13% |  3.37e-14 |      
+       60 |   0.8895 |  2.285365e+03 |   +0.12% |  5.49e-14 |      
+       70 |   0.8830 |  2.292301e+03 |   +0.30% |  8.94e-14 |      
+       80 |   0.8799 |  2.299075e+03 |   +0.30% |  1.46e-13 |      
+       90 |   0.8756 |  2.306694e+03 |   +0.33% |  2.37e-13 |      
+      100 |   0.8666 |  2.314499e+03 |   +0.34% |  3.86e-13 |      
+      110 |   0.8752 |  2.322139e+03 |   +0.33% |  6.29e-13 |      
+      120 |   0.8759 |  2.329677e+03 |   +0.32% |  1.03e-12 |      
+      130 |   0.8710 |  2.335463e+03 |   +0.25% |  1.67e-12 |      
+      140 |   0.8647 |  2.339903e+03 |   +0.19% |  2.72e-12 |      
+      150 |   0.8631 |  2.344813e+03 |   +0.21% |  4.43e-12 |      
+      160 |   0.8644 |  2.350803e+03 |   +0.26% |  7.22e-12 |      
+      170 |   0.8635 |  2.363163e+03 |   +0.53% |  1.18e-11 |      
+      180 |   0.8461 |  2.395891e+03 |   +1.38% |  1.92e-11 |      
+      190 |   0.8218 |  2.454221e+03 |   +2.43% |  3.12e-11 |      
+      200 |   0.7904 |  2.549071e+03 |   +3.86% |  5.08e-11 |      
+      210 |   0.7675 |  2.666511e+03 |   +4.61% |  8.28e-11 |      
+      220 |   0.7300 |  2.797058e+03 |   +4.90% |  1.35e-10 |      
+      230 |   0.7102 |  2.891956e+03 |   +3.39% |  2.20e-10 |      
+      240 |   0.6948 |  3.023529e+03 |   +4.55% |  3.58e-10 |      
+      250 |   0.6556 |  3.241229e+03 |   +7.20% |  5.83e-10 |      
+      260 |   0.6229 |  3.352047e+03 |   +3.42% |  9.49e-10 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 267
+      266 |   0.5999 |  3.460288e+03 |          |           |      
+      270 |   0.5744 |  3.547358e+03 |   +5.83% |  1.55e-09 |      
+      280 |   0.5529 |  3.748462e+03 |   +5.67% |  2.52e-09 |      
+      290 |   0.5121 |  3.943020e+03 |   +5.19% |  4.10e-09 |      
+      300 |   0.4724 |  4.174983e+03 |   +5.88% |  6.68e-09 |      
+      310 |   0.4335 |  4.320480e+03 |   +3.48% |  1.09e-08 |      
+      320 |   0.3930 |  4.573578e+03 |   +5.86% |  1.77e-08 |      
+      330 |   0.3529 |  4.785457e+03 |   +4.63% |  2.89e-08 |      
+      340 |   0.3258 |  4.933702e+03 |   +3.10% |  4.34e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[INFO GPL-0041] Total routing overflow: 0.0000
+[INFO GPL-0042] Number of overflowed tiles: 0 (0.00%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.9487
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.9255
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.8722
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.8006
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.9371
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      350 |   0.2936 |  5.066622e+03 |   +2.69% |  6.39e-08 |      
+      360 |   0.2602 |  5.174855e+03 |   +2.14% |  9.42e-08 |      
+      370 |   0.2275 |  5.290648e+03 |   +2.24% |  1.39e-07 |      
+      380 |   0.1955 |  5.394223e+03 |   +1.96% |  2.04e-07 |      
+      390 |   0.1686 |  5.491458e+03 |   +1.80% |  3.01e-07 |      
+      400 |   0.1445 |  5.600028e+03 |   +1.98% |  4.44e-07 |      
+      410 |   0.1179 |  5.681654e+03 |   +1.46% |  6.53e-07 |      
+      417 |   0.0992 |  5.707767e+03 |          |  8.91e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 417
+[INFO GPL-1003] Routability mode iteration count: 82
+[INFO GPL-1005] Routability final weighted congestion: 0.8706
+[INFO GPL-1002] Placed Cell Area             6546.9975
+[INFO GPL-1003] Available Free Area         13305.2608
+[INFO GPL-1004] Minimum Feasible Density        0.5000 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5467
+[INFO GPL-1008]     - For 80% usage of free space: 0.6151
+[INFO GPL-1009]     - For 50% usage of free space: 0.9841
+[INFO GPL-1011] Original area (um^2): 6547.00
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 6547.00 (+0.00%)
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                86     322.81
+  Tap cell                                202     252.74
+  Buffer                                    1       5.00
+  Inverter                                 19      71.32
+  Sequential cell                         112    2392.29
+  Multi-Input combinational cell          374    3165.54
+  Total                                   794    6209.71
+Writing OpenROAD database to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.odb'…
+Writing netlist to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.nl.v'…
+Writing powered netlist to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.pnl.v'…
+Writing layout to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.def'…
+Writing timing constraints to '/home/pikrii/countdown_timer/asic/runs/RUN_2026-12-25_18-02-08/28-openroad-globalplacement/countdown_timer_core.sdc'…
